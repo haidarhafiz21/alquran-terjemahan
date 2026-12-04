@@ -80,8 +80,15 @@ const I = {
   arrow: svg('<path d="M5 12h14M13 6l6 6-6 6"/>'),
 };
 // Ikon yang diulang di setiap ayat memakai sprite agar HTML tetap ringan.
-const SPRITE = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></g></symbol><symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></g></symbol></svg>`;
-const USE = (id) => `<svg class="icon" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const SPRITE = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></g></symbol><symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></g></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.8v12.4a.8.8 0 0 0 1.2.7l9.6-6.2a.8.8 0 0 0 0-1.4L9.7 5.1a.8.8 0 0 0-1.2.7z" fill="currentColor"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5.5" width="3.6" height="13" rx="1" fill="currentColor"/><rect x="13.4" y="5.5" width="3.6" height="13" rx="1" fill="currentColor"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><rect x="5.5" y="6" width="2.4" height="12" rx="1" fill="currentColor"/><path d="M18.5 6.9v10.2a.8.8 0 0 1-1.2.7L9.9 12.7a.8.8 0 0 1 0-1.4l7.4-5.1a.8.8 0 0 1 1.2.7z" fill="currentColor"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><rect x="16.1" y="6" width="2.4" height="12" rx="1" fill="currentColor"/><path d="M5.5 6.9v10.2a.8.8 0 0 0 1.2.7l7.4-5.1a.8.8 0 0 0 0-1.4L6.7 6.2a.8.8 0 0 0-1.2.7z" fill="currentColor"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg>`;
+const USE = (id, cls = 'icon') => `<svg class="${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const RECITERS = [
+  ['alafasy', 'Misyari Rasyid Al-Afasi'],
+  ['sudais', 'Abdurrahman As-Sudais'],
+  ['husary', 'Mahmud Khalil Al-Husari'],
+  ['minshawi', 'Muhammad Siddiq Al-Minsyawi'],
+  ['maher', 'Maher Al-Mu’aiqly'],
+];
 const STAR = (cls) => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="5.5" y="5.5" width="13" height="13"/><rect x="5.5" y="5.5" width="13" height="13" transform="rotate(45 12 12)"/></g><circle cx="12" cy="12" r="2.1" fill="currentColor"/></svg>`;
 
 // ── Aset (dengan versi untuk cache) ─────────────────────────────────────────
@@ -110,6 +117,25 @@ await writeFile(path.join(OUT, 'assets/data/search-index.js'), indexJs, 'utf8');
 await writeFile(path.join(OUT, 'assets/favicon.svg'),
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#1c5a4b"/><g fill="none" stroke="#faf8f3" stroke-width="1.4" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11"/><rect x="6.5" y="6.5" width="11" height="11" transform="rotate(45 12 12)"/></g><circle cx="12" cy="12" r="1.8" fill="#faf8f3"/></svg>\n`, 'utf8');
 
+// Manifest agar situs bisa ditambahkan ke layar utama ponsel (Android & iOS).
+await writeFile(path.join(OUT, 'manifest.webmanifest'), `${JSON.stringify({
+  name: SITE_NAME,
+  short_name: 'Al-Qur’an',
+  description: 'Al-Qur’an dan Terjemahannya Kemenag RI (Edisi Penyempurnaan 2019) dengan audio murattal.',
+  lang: 'id',
+  dir: 'ltr',
+  start_url: './index.html',
+  scope: './',
+  display: 'minimal-ui',
+  background_color: '#faf8f3',
+  theme_color: '#1c5a4b',
+  icons: [
+    { src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png' },
+    { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png' },
+    { src: 'assets/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+  ],
+}, null, 2)}\n`, 'utf8');
+
 // ── Kerangka halaman ─────────────────────────────────────────────────────────
 // Dijalankan di <head> sebelum render agar tema & ukuran huruf tidak "berkedip".
 const HEAD_SCRIPT = `(function(d){d.className=d.className.replace('no-js','js');try{var p=JSON.parse(localStorage.getItem('qt:prefs')||'{}');if(p.theme==='light'||p.theme==='dark')d.setAttribute('data-theme',p.theme);if(p.ar)d.style.setProperty('--ar-scale',p.ar);if(p.tr)d.style.setProperty('--tr-scale',p.tr);d.setAttribute('data-lt',p.lt?'on':'off');if(p.arOn===false)d.setAttribute('data-ar','off');if(p.trOn===false)d.setAttribute('data-tr','off');if(p.fn===false)d.setAttribute('data-fn','off');}catch(e){}})(document.documentElement);`;
@@ -134,7 +160,8 @@ function header(root, current) {
 </header>`;
 }
 
-const SETTINGS = `<div class="settings" id="settings" role="dialog" aria-label="Pengaturan tampilan" hidden>
+const SETTINGS = `<div class="settings-backdrop" data-settings-backdrop hidden></div>
+<div class="settings" id="settings" role="dialog" aria-label="Pengaturan tampilan" hidden>
   <h2>Tampilan <button class="iconbtn" type="button" data-close aria-label="Tutup pengaturan">${I.close}</button></h2>
   <div class="settings__group">
     <p class="settings__label">Tema</p>
@@ -154,6 +181,25 @@ const SETTINGS = `<div class="settings" id="settings" role="dialog" aria-label="
     <label class="check">Terjemahan <input type="checkbox" data-pref="trOn" checked></label>
     <label class="check">Catatan kaki <input type="checkbox" data-pref="fn" checked></label>
   </div>
+  <div class="settings__group">
+    <p class="settings__label">Audio murattal</p>
+    <label class="selectrow"><span>Qari</span><select data-pref-select="rec">${RECITERS.map(([k, n]) => `<option value="${k}">${e(n)}</option>`).join('')}</select></label>
+    <label class="check">Lanjut ke ayat berikutnya <input type="checkbox" data-pref="cont" checked></label>
+    <label class="check">Gulir mengikuti bacaan <input type="checkbox" data-pref="follow" checked></label>
+  </div>
+</div>`;
+
+// Pemutar audio (halaman juz & surah). Jumlah ayat per surah dipakai untuk
+// menghitung nomor ayat global (sumber audio cadangan memakai penomoran itu).
+const PLAYER = `<div class="player" id="player" role="region" aria-label="Pemutar audio" data-counts="${surahs.map((s) => s.verses).join(',')}" hidden>
+  <div class="player__progress" aria-hidden="true"><span data-audio-progress></span></div>
+  <div class="player__inner wrap-narrow">
+    <button class="player__btn" type="button" data-audio="prev" aria-label="Ayat sebelumnya">${USE('prev')}</button>
+    <button class="player__btn player__btn--main" type="button" data-audio="toggle" aria-label="Jeda">${USE('play', 'icon icon-play')}${USE('pause', 'icon icon-pause')}<span class="player__spinner" aria-hidden="true"></span></button>
+    <button class="player__btn" type="button" data-audio="next" aria-label="Ayat berikutnya">${USE('next')}</button>
+    <div class="player__info" aria-live="polite"><strong data-audio-title></strong><span data-audio-sub></span></div>
+    <button class="player__btn" type="button" data-audio="close" aria-label="Tutup pemutar">${USE('x')}</button>
+  </div>
 </div>`;
 
 function footer(root) {
@@ -170,14 +216,15 @@ function footer(root) {
 </footer>`;
 }
 
-function layout({ root, file, title, description, nav, main, body = {}, scripts = '', arabic = false, base = '' }) {
+function layout({ root, file, title, description, nav, main, body = {}, scripts = '', arabic = false, base = '', player = false }) {
   const bodyAttrs = Object.entries(body).map(([k, v]) => ` data-${k}="${e(v)}"`).join('');
   const canonical = SITE_URL && file !== '404.html' ? `\n<link rel="canonical" href="${SITE_URL}/${file === 'index.html' ? '' : file}">` : '';
   return `<!doctype html>
 <html lang="id" class="no-js" data-root="${root}">
 <head>
 <meta charset="utf-8">${base ? `\n<base href="${e(base)}">` : ''}
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
 <title>${e(title)}</title>
 <meta name="description" content="${e(description)}">
 <meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
@@ -187,6 +234,9 @@ function layout({ root, file, title, description, nav, main, body = {}, scripts 
 <meta property="og:description" content="${e(description)}">
 <meta property="og:locale" content="id_ID">${canonical}
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${root}assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
+<link rel="manifest" href="${root}manifest.webmanifest">
 <link rel="preload" href="${root}assets/fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>${arabic ? `\n<link rel="preload" href="${root}assets/fonts/lpmq-isep-misbah.woff2" as="font" type="font/woff2" crossorigin>` : ''}
 <link rel="stylesheet" href="${root}assets/css/site.css?v=${H.css}">
 <script>${HEAD_SCRIPT}</script>
@@ -197,7 +247,7 @@ ${SPRITE}
 ${header(root, nav)}
 ${main}
 ${footer(root)}
-${SETTINGS}
+${SETTINGS}${player ? `\n${PLAYER}` : ''}
 <script src="${root}assets/js/site.js?v=${H.js}" defer></script>${scripts}
 </body>
 </html>
@@ -220,7 +270,7 @@ function renderAyah(v) {
   return `<article class="ayah" id="${id}" data-cite="${e(cite)}">
     <div class="ayah__side">
       <a class="ayah__num" href="#${id}">${id}</a>
-      <div class="ayah__tools"><button class="textbtn" type="button" data-copy title="Salin ayat">${USE('copy')}<span class="visually-hidden">Salin ayat ${id}</span></button><button class="textbtn" type="button" data-link title="Salin tautan">${USE('link')}<span class="visually-hidden">Salin tautan ayat ${id}</span></button></div>
+      <div class="ayah__tools"><button class="textbtn textbtn--play" type="button" data-play title="Putar audio">${USE('play', 'icon icon-play')}${USE('pause', 'icon icon-pause')}<span class="visually-hidden">Putar audio ayat ${id}</span></button><button class="textbtn" type="button" data-copy title="Salin ayat">${USE('copy')}<span class="visually-hidden">Salin ayat ${id}</span></button><button class="textbtn" type="button" data-link title="Salin tautan">${USE('link')}<span class="visually-hidden">Salin tautan ayat ${id}</span></button></div>
     </div>
     <div class="ayah__body">
       <p class="ayah__ar ar" lang="ar" dir="rtl">${e(v.ar)} <span class="ayah__end" aria-hidden="true">&#x06DD;${arDigits(v.a)}</span></p>
@@ -292,6 +342,7 @@ function readerBar(list) {
   const v = list[0];
   return `<div class="reader-bar"><div class="wrap-narrow reader-bar__inner">
     <span class="reader-bar__where" data-where><strong>${e(S(v.s).name)}</strong> · ayat ${v.a}</span>
+    <button class="readbtn" type="button" data-play-here>${USE('play', 'icon icon-play')}${USE('pause', 'icon icon-pause')}<span data-play-label>Putar</span></button>
     ${jumpSelect(list)}
   </div></div>`;
 }
@@ -340,7 +391,8 @@ async function buildJuz(j) {
   const desc = `Juz ${j} Al-Qur’an (${juzLabel(j)}): teks Arab, terjemahan, dan catatan kaki Kemenag RI edisi 2019, lengkap dengan judul tema setiap kelompok ayat.`;
   await writeFile(path.join(OUT, 'juz', `${j}.html`), layout({
     root: '../', file: `juz/${j}.html`, title: `Juz ${j} · ${juzLabel(j)} — ${SITE_NAME}`, description: desc, nav: 'juz', main,
-    body: { 'juz-label': `Juz ${j}` }, arabic: true,
+    body: { 'juz-label': `Juz ${j}`, ...(j < 30 ? { 'next-href': `${j + 1}.html`, 'next-label': `Juz ${j + 1}` } : {}) },
+    arabic: true, player: true,
   }), 'utf8');
   return first;
 }
@@ -392,7 +444,8 @@ async function buildSurah(n) {
   const desc = `Surah ${m.name} (${m.meaning}), ${m.verses} ayat, ${m.place}: teks Arab, terjemahan, dan catatan kaki Kemenag RI edisi 2019.`;
   await writeFile(path.join(OUT, 'surah', `${n}.html`), layout({
     root: '../', file: `surah/${n}.html`, title: `Surah ${m.name} (${m.meaning}) — ${SITE_NAME}`, description: desc, nav: 'surah', main,
-    body: { 'juz-label': juzText }, arabic: true,
+    body: { 'juz-label': juzText, ...(n < 114 ? { 'next-href': `${n + 1}.html`, 'next-label': `Surah ${S(n + 1).name}` } : {}) },
+    arabic: true, player: true,
   }), 'utf8');
 }
 

@@ -36,6 +36,8 @@ SITE_URL=https://domain-anda.id npm run build
   - judul tema dan nama surah dengan berbagai ejaan ("yasin", "al kahfi", "kautsar")
   - rujukan ayat: `2:255`, `QS 36:1`, `al baqarah 183`, `juz 30`
   - transliterasi Latin
+- **Audio murattal** per ayat dengan 5 qari (Misyari Rasyid Al-Afasi, Abdurrahman As-Sudais, Mahmud Khalil Al-Husari, Muhammad Siddiq Al-Minsyawi, Maher Al-Mu’aiqly). Ayat diputar berurutan, basmalah diputar sebelum awal surah, halaman ikut menggulir, dan pemutar bisa dikendalikan dari layar kunci. Audio diambil dari everyayah.com, dengan cadangan otomatis ke cdn.islamic.network yang menyajikan rekaman yang sama.
+- **Siap di semua perangkat**: diuji di mesin WebKit (iPhone/iPad) dan Chrome (Android/desktop), dan bisa ditambahkan ke layar utama ponsel.
 - **Pengaturan tampilan**: tema terang/gelap, ukuran huruf Arab dan terjemahan, serta tampil/sembunyikan teks Arab, Latin, terjemahan, dan catatan kaki. Pengaturan tersimpan di browser.
 - Halaman **Sumber & Metode** (`tentang.html`) menampilkan hasil verifikasi dan rincian setiap perbedaan antarsumber.
 

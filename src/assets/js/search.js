@@ -21,7 +21,7 @@
   var DROP = /[‘’ʻʼ`'"“”]/g;
   var DROP_ONE = /[‘’ʻʼ`'"“”]/;
   function fold(s) {
-    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
       .replace(DROP, '').replace(/[^a-z0-9]+/g, ' ').trim();
   }
   // Sama dengan fold(), tetapi menyimpan posisi asal tiap karakter (untuk <mark>).
@@ -30,7 +30,7 @@
     for (var i = 0; i < str.length; i++) {
       var ch = str[i];
       if (DROP_ONE.test(ch)) continue;
-      var base = ch.charCodeAt(0) < 128 ? ch.toLowerCase() : ch.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+      var base = ch.charCodeAt(0) < 128 ? ch.toLowerCase() : ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
       for (var k = 0; k < base.length; k++) {
         var c = base[k];
         if ((c >= 'a' && c <= 'z') || (c >= '0' && c <= '9')) { text += c; map.push(i); space = false; }
