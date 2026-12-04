@@ -1,0 +1,10 @@
+# Hasil build — dibangkitkan dengan `npm run build`, diterbitkan dengan `npm run deploy`
+dist/
+
+# Data mentah sumber — diunduh ulang dengan `npm run fetch` dan `npm run snapshot`
+data/raw/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

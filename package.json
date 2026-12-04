@@ -1,0 +1,20 @@
+{
+  "name": "alquran-terjemahan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Situs statis Al-Qur'an dan Terjemahannya (Kemenag RI, Edisi Penyempurnaan 2019) dengan verifikasi silang sumber.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-sources.mjs data/raw",
+    "snapshot": "node scripts/snapshot-official.mjs data/raw/kemenag",
+    "verify": "node scripts/verify.mjs data/raw data",
+    "build": "node scripts/build.mjs data dist",
+    "serve": "node scripts/serve.mjs dist 8080",
+    "deploy": "node scripts/deploy.mjs",
+    "test": "node scripts/test-output.mjs data dist && node scripts/test-search.mjs dist",
+    "all": "npm run fetch && npm run snapshot && npm run verify && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

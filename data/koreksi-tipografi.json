@@ -1,0 +1,58 @@
+{
+  "keterangan": "Koreksi tipografi atas teks resmi quran.kemenag.go.id. Hanya tanda baca, spasi, dan karakter rusak — TIDAK ADA KATA YANG DIUBAH. Setiap entri diperiksa otomatis oleh scripts/verify.mjs: teks 'sebelum' harus ada tepat satu kali di teks resmi, dan bila bukti menyebut 'myquran', teks 'sesudah' harus ada di salinan api.myquran.com.",
+  "terjemahan": [
+    {
+      "ayat": "37:100",
+      "sebelum": "100. (Ibrahim berdoa,)",
+      "sesudah": "(Ibrahim berdoa,)",
+      "alasan": "Nomor ayat ikut tertulis di awal terjemahan.",
+      "bukti": ["myquran"]
+    },
+    {
+      "ayat": "7:73",
+      "sebelum": "Kami telah mengutus) kepada",
+      "sesudah": "(Kami telah mengutus) kepada",
+      "alasan": "Kurung buka hilang. Kata dalam kurung menandai tambahan penerjemah.",
+      "bukti": ["myquran", "quran.nu.or.id"]
+    },
+    {
+      "ayat": "51:37",
+      "sebelum": "tanda (kebesaran-Nya702) di (negeri)",
+      "sesudah": "tanda (kebesaran-Nya)702) di (negeri)",
+      "alasan": "Kurung tutup “tertelan” penanda catatan kaki 702. Kata dalam kurung menandai tambahan penerjemah.",
+      "bukti": ["myquran", "quran.nu.or.id"]
+    },
+    {
+      "ayat": "5:63",
+      "sebelum": "seburuk- buruk",
+      "sesudah": "seburuk-buruk",
+      "alasan": "Spasi sisa pemenggalan baris. Kata ulang ditulis tanpa spasi, seperti di QS 2:126, 2:206, dan 3:12.",
+      "bukti": ["ejaan"]
+    },
+    {
+      "ayat": "21:37",
+      "sebelum": "(kekuasaan)- Ku",
+      "sesudah": "(kekuasaan)-Ku",
+      "alasan": "Spasi sisa pemenggalan baris sebelum kata ganti -Ku, yang di ayat lain selalu ditulis rapat (mis. QS 2:186, 15:29, 20:42).",
+      "bukti": ["ejaan"]
+    },
+    {
+      "ayat": "51:37",
+      "catatan": 702,
+      "sebelum": "bahwayangdimaksudadalahsebuah",
+      "sesudah": "bahwa yang dimaksud adalah sebuah",
+      "alasan": "Spasi antarkata hilang di catatan kaki 702 (sama di semua salinan digital). Kalimat yang sama di awal catatan ini ditulis “yang dimaksud dengan … adalah”.",
+      "bukti": ["ejaan"]
+    }
+  ],
+  "perluDitinjau": [
+    {
+      "ayat": "3:13",
+      "catatan": "Kurung tutup untuk “(dalam pertempuran” tidak ada di semua sumber digital (situs resmi, equran.id, api.myquran.com, quran.nu.or.id). Kemungkinan tertelan penanda catatan kaki 86, seperti kasus QS 51:37, tetapi tanpa pembanding teks dibiarkan apa adanya."
+    },
+    {
+      "ayat": "22:27",
+      "catatan": "Kurung tutup untuk “(Wahai Ibrahim,” tidak ada di semua sumber digital (situs resmi, equran.id, api.myquran.com, quran.nu.or.id). Posisi kurung tidak bisa dipastikan tanpa edisi cetak, jadi teks dibiarkan apa adanya."
+    }
+  ]
+}

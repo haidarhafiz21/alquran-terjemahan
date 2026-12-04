@@ -1,0 +1,3244 @@
+{
+ "generatedAt": "2026-12-04T16:25:22.638Z",
+ "passed": true,
+ "problems": [],
+ "notes": [
+  "Pembagian juz resmi berbeda dari Tanzil pada 15 ayat: 3:92 (resmi 4, Tanzil 3); 5:82 (resmi 6, Tanzil 7); 9:93 (resmi 10, Tanzil 11); 15:1 (resmi 13, Tanzil 14); 27:56 (resmi 19, Tanzil 20); 27:57 (resmi 19, Tanzil 20); 27:58 (resmi 19, Tanzil 20); 27:59 (resmi 19, Tanzil 20); 29:45 (resmi 21, Tanzil 20); 36:22 (resmi 23, Tanzil 22)",
+  "Format nomor catatan kaki tidak baku — 41:42: catatan 672 ditulis \"(672 …\" di data resmi (seharusnya \"672) …\"). Nomor dibaca apa adanya; isi catatan tidak diubah."
+ ],
+ "counts": {
+  "verses": 6236,
+  "surahs": 114,
+  "footnotes": 763,
+  "themeGroups": 1137,
+  "themeNames": 1121
+ },
+ "structure": [
+  {
+   "label": "Situs resmi Kemenag (data ayat)",
+   "bad": []
+  },
+  {
+   "label": "Situs resmi Kemenag (daftar surah)",
+   "bad": []
+  },
+  {
+   "label": "equran.id",
+   "bad": []
+  },
+  {
+   "label": "api.myquran.com",
+   "bad": []
+  }
+ ],
+ "juzDifferences": [
+  "3:92 (resmi 4, Tanzil 3)",
+  "5:82 (resmi 6, Tanzil 7)",
+  "9:93 (resmi 10, Tanzil 11)",
+  "15:1 (resmi 13, Tanzil 14)",
+  "27:56 (resmi 19, Tanzil 20)",
+  "27:57 (resmi 19, Tanzil 20)",
+  "27:58 (resmi 19, Tanzil 20)",
+  "27:59 (resmi 19, Tanzil 20)",
+  "29:45 (resmi 21, Tanzil 20)",
+  "36:22 (resmi 23, Tanzil 22)",
+  "36:23 (resmi 23, Tanzil 22)",
+  "36:24 (resmi 23, Tanzil 22)",
+  "36:25 (resmi 23, Tanzil 22)",
+  "36:26 (resmi 23, Tanzil 22)",
+  "36:27 (resmi 23, Tanzil 22)"
+ ],
+ "juzBoundaries": [
+  {
+   "juz": 4,
+   "official": "3:92",
+   "tanzil": "3:93"
+  },
+  {
+   "juz": 7,
+   "official": "5:83",
+   "tanzil": "5:82"
+  },
+  {
+   "juz": 11,
+   "official": "9:94",
+   "tanzil": "9:93"
+  },
+  {
+   "juz": 14,
+   "official": "15:2",
+   "tanzil": "15:1"
+  },
+  {
+   "juz": 20,
+   "official": "27:60",
+   "tanzil": "27:56"
+  },
+  {
+   "juz": 21,
+   "official": "29:45",
+   "tanzil": "29:46"
+  },
+  {
+   "juz": 23,
+   "official": "36:22",
+   "tanzil": "36:28"
+  }
+ ],
+ "compare": [
+  {
+   "field": "Terjemahan",
+   "same": 5785,
+   "mirrorsAgreeOfficialDiff": [],
+   "allDiff": [],
+   "onlyEquranDiff": [],
+   "onlyMyquranDiff": [
+    {
+     "k": "2:8",
+     "official": "…ka itu bukanlah orang-orang ⟦⟧mukmin.",
+     "other": "…ka itu bukanlah orang-orang ⟦yang ⟧mukmin."
+    },
+    {
+     "k": "2:20",
+     "official": "…eka. Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…eka. Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "2:32",
+     "official": "Mereka menjawab, “Maha⟦ Suci Engkau. Tidak ada pengetahuan bagi kami, selain yang telah Engkau ajarkan kepada kami. Sesungguhnya Engkaulah Yang Maha Mengetahui lagi Maha B⟧ijaksana.”",
+     "other": "Mereka menjawab, “Maha⟦suci Engkau. Tidak ada pengetahuan bagi kami, selain yang telah Engkau ajarkan kepada kami. Sesungguhnya Engkaulah Yang Maha Mengetahui lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "2:44",
+     "official": "…ndiri, padahal kamu membaca ⟦kitab ⟧suci (Taurat)? Tidakkah kamu…",
+     "other": "…ndiri, padahal kamu membaca ⟦⟧suci (Taurat)? Tidakkah kamu…"
+    },
+    {
+     "k": "2:91",
+     "official": "…kepada kami.” Mereka ingkar ⟦⟧pada apa yang setelahnya, pa…",
+     "other": "…kepada kami.” Mereka ingkar ⟦ke⟧pada apa yang setelahnya, pa…"
+    },
+    {
+     "k": "2:106",
+     "official": "… mengetahui bahwa Allah Maha⟦ K⟧uasa atas segala sesuatu?",
+     "other": "… mengetahui bahwa Allah Maha⟦k⟧uasa atas segala sesuatu?"
+    },
+    {
+     "k": "2:109",
+     "official": "…Nya. Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…Nya. Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "2:115",
+     "official": "…lah. Sesungguhnya Allah Maha⟦ L⟧uas lagi Maha Mengetahui.",
+     "other": "…lah. Sesungguhnya Allah Maha⟦l⟧uas lagi Maha Mengetahui."
+    },
+    {
+     "k": "2:116",
+     "official": "…Allah mengangkat anak.” Maha⟦ S⟧uci Allah, bahkan milik-Nyal…",
+     "other": "…Allah mengangkat anak.” Maha⟦s⟧uci Allah, bahkan milik-Nyal…"
+    },
+    {
+     "k": "2:129",
+     "official": "…ngguhnya Engkaulah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…ngguhnya Engkaulah Yang Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "2:148",
+     "official": "…nya. Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…nya. Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "2:157",
+     "official": "…h ampunan dan rahmat dari Tu⟦⟧hannya dan mereka itulah ora…",
+     "other": "…h ampunan dan rahmat dari Tu⟦-⟧hannya dan mereka itulah ora…"
+    },
+    {
+     "k": "2:164",
+     "official": "…, pergantian malam dan siang⟦,⟧ bahtera yang berlayar di la…",
+     "other": "…, pergantian malam dan siang⟦⟧ bahtera yang berlayar di la…"
+    },
+    {
+     "k": "2:196",
+     "official": "… ketahuilah bahwa Allah Maha⟦ K⟧eras hukuman-Nya.",
+     "other": "… ketahuilah bahwa Allah Maha⟦k⟧eras hukuman-Nya."
+    },
+    {
+     "k": "2:202",
+     "official": "… mereka kerjakan. Allah Maha⟦ C⟧epat perhitungan-Nya.",
+     "other": "… mereka kerjakan. Allah Maha⟦c⟧epat perhitungan-Nya."
+    },
+    {
+     "k": "2:209",
+     "official": "… ketahuilah bahwa Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… ketahuilah bahwa Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "2:211",
+     "official": "…nya, sesungguhnya Allah Maha⟦ K⟧eras hukuman-Nya.",
+     "other": "…nya, sesungguhnya Allah Maha⟦k⟧eras hukuman-Nya."
+    },
+    {
+     "k": "2:220",
+     "official": "…amu. Sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…amu. Sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "2:228",
+     "official": "…ihan atas mereka. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ihan atas mereka. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "2:240",
+     "official": "…i mereka sendiri. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…i mereka sendiri. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "2:247",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ L⟧uas (kekuasaan dan rezeki-Ny…",
+     "other": "…ng Dia kehendaki. Allah Maha⟦l⟧uas (kekuasaan dan rezeki-Ny…"
+    },
+    {
+     "k": "2:255",
+     "official": "… tuhan selain Dia, Yang Maha⟦ Hidup lagi terus-menerus mengurus (makhluk-Nya). Dia tidak dilanda oleh kantuk dan tidak (pula) oleh tidur. Milik-Nyalah apa yang ada di langit dan apa yang ada di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka. Mereka tidak mengetahui sesuatu apa pun dari ilmu-Nya, kecuali apa yang Dia kehendaki. Kursi-Nya (ilmu dan kekuasaan-Nya) meliputi langit dan bumi. Dia tidak merasa berat memelihara keduanya. Dialah yang Maha Tinggi lagi Maha A⟧gung.",
+     "other": "… tuhan selain Dia, Yang Maha⟦hidup lagi terus-menerus mengurus (makhluk-Nya). Dia tidak dilanda oleh kantuk dan tidak (pula) oleh tidur. Milik-Nyalah apa yang ada di langit dan apa yang ada di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka. Mereka tidak mengetahui sesuatu apa pun dari ilmu-Nya, kecuali apa yang Dia kehendaki. Kursi-Nya (ilmu dan kekuasaan-Nya) meliputi langit dan bumi. Dia tidak merasa berat memelihara keduanya. Dialah yang Mahatinggi lagi Mahaa⟧gung."
+    },
+    {
+     "k": "2:259",
+     "official": "… mengetahui bahwa Allah Maha⟦ K⟧uasa atas segala sesuatu.”",
+     "other": "… mengetahui bahwa Allah Maha⟦k⟧uasa atas segala sesuatu.”"
+    },
+    {
+     "k": "2:260",
+     "official": "… Ketahuilah bahwa Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… Ketahuilah bahwa Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "2:261",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ L⟧uas lagi Maha Mengetahui.",
+     "other": "…ng Dia kehendaki. Allah Maha⟦l⟧uas lagi Maha Mengetahui."
+    },
+    {
+     "k": "2:263",
+     "official": "…n yang menyakiti. Allah Maha⟦ K⟧aya lagi Maha Penyantun.",
+     "other": "…n yang menyakiti. Allah Maha⟦k⟧aya lagi Maha Penyantun."
+    },
+    {
+     "k": "2:267",
+     "official": "… Ketahuilah bahwa Allah Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "… Ketahuilah bahwa Allah Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "2:268",
+     "official": "… dan karunia-Nya. Allah Maha⟦ L⟧uas lagi Maha Mengetahui.",
+     "other": "… dan karunia-Nya. Allah Maha⟦l⟧uas lagi Maha Mengetahui."
+    },
+    {
+     "k": "2:271",
+     "official": "…gian kesalahanmu. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…gian kesalahanmu. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "2:273",
+     "official": "…kan, sesungguhnya Allah Maha⟦ T⟧ahu tentang itu.",
+     "other": "…kan, sesungguhnya Allah Maha⟦t⟧ahu tentang itu."
+    },
+    {
+     "k": "2:284",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng Dia kehendaki. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "3:2",
+     "official": "… tuhan selain Dia, Yang Maha⟦ H⟧idup lagi Maha Mengurus (mak…",
+     "other": "… tuhan selain Dia, Yang Maha⟦h⟧idup lagi Maha Mengurus (mak…"
+    },
+    {
+     "k": "3:4",
+     "official": "…ang sangat keras. Allah Maha⟦ P⟧erkasa lagi mempunyai balasa…",
+     "other": "…ang sangat keras. Allah Maha⟦p⟧erkasa lagi mempunyai balasa…"
+    },
+    {
+     "k": "3:6",
+     "official": "… tuhan selain Dia, Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… tuhan selain Dia, Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "3:18",
+     "official": "… tuhan selain Dia, Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… tuhan selain Dia, Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "3:26",
+     "official": "…an. Sesungguhnya Engkau Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…an. Sesungguhnya Engkau Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "3:29",
+     "official": "…yang ada di bumi. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…yang ada di bumi. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "3:62",
+     "official": "…lahlah yang benar-benar Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…lahlah yang benar-benar Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "3:73",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ L⟧uas lagi Maha Mengetahui.”",
+     "other": "…ng Dia kehendaki. Allah Maha⟦l⟧uas lagi Maha Mengetahui.”"
+    },
+    {
+     "k": "3:95",
+     "official": "…anlah (Nabi Muhammad), “Maha⟦ B⟧enar Allah (dalam firman-Nya…",
+     "other": "…anlah (Nabi Muhammad), “Maha⟦b⟧enar Allah (dalam firman-Nya…"
+    },
+    {
+     "k": "3:97",
+     "official": "…maka sesungguhnya Allah Maha⟦ K⟧aya (tidak memerlukan sesuat…",
+     "other": "…maka sesungguhnya Allah Maha⟦k⟧aya (tidak memerlukan sesuat…"
+    },
+    {
+     "k": "3:126",
+     "official": "… selain dari Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… selain dari Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "3:153",
+     "official": "…a yang menimpamu. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…a yang menimpamu. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "3:156",
+     "official": "…i penyesalan di hati mereka.⟦ Allah menghidupkan dan mematikan. Allah Maha Melihat apa yang kamu kerjakan.⟧",
+     "other": "…i penyesalan di hati mereka.⟦⟧"
+    },
+    {
+     "k": "3:165",
+     "official": "…ri.” Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ri.” Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "3:180",
+     "official": "…ngit dan di bumi. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…ngit dan di bumi. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "3:189",
+     "official": "… langit dan bumi. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "… langit dan bumi. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "3:191",
+     "official": "…akan semua ini sia-sia. Maha⟦ S⟧uci Engkau. Lindungilah kami…",
+     "other": "…akan semua ini sia-sia. Maha⟦s⟧uci Engkau. Lindungilah kami…"
+    },
+    {
+     "k": "3:199",
+     "official": "…nya. Sesungguhnya Allah Maha⟦ C⟧epat perhitungan-Nya.",
+     "other": "…nya. Sesungguhnya Allah Maha⟦c⟧epat perhitungan-Nya."
+    },
+    {
+     "k": "4:11",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:17",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:24",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:26",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:34",
+     "official": "…eka. Sesungguhnya Allah Maha⟦ Tinggi lagi Maha B⟧esar.",
+     "other": "…eka. Sesungguhnya Allah Maha⟦tinggi lagi Mahab⟧esar."
+    },
+    {
+     "k": "4:35",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ T⟧eliti.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦t⟧eliti."
+    },
+    {
+     "k": "4:56",
+     "official": "…zab. Sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…zab. Sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "4:72",
+     "official": "…ut berperang bersama mereka.⟦\"⟧",
+     "other": "…ut berperang bersama mereka.⟦”⟧"
+    },
+    {
+     "k": "4:85",
+     "official": "…n (dosa) darinya. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…n (dosa) darinya. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "4:91",
+     "official": "… kepadamu alasan yang nyata ⟦⟧(untuk menawan dan membunuh)…",
+     "other": "… kepadamu alasan yang nyata ⟦terhadap ⟧(untuk menawan dan membunuh)…"
+    },
+    {
+     "k": "4:92",
+     "official": "…rdekakan hamba sahaya mukmin⟦. Jika dia (terbunuh) dari kaum (kafir) yang ada perjanjian (damai) antara mereka dengan kamu, (hendaklah pembunuh) membayar tebusan yang diserahkan kepada keluarganya serta memerdekakan hamba sahaya mukmin. Siapa yang tidak mendapatkan (hamba sahaya) hendaklah berpuasa dua bulan berturut-turut sebagai (ketetapan) cara bertobat dari Allah. Allah Maha Mengetahui lagi Maha B⟧ijaksana.",
+     "other": "…rdekakan hamba sahaya mukmin⟦at. Jika dia (terbunuh) dari kaum (kafir) yang ada perjanjian (damai) antara mereka dengan kamu, (hendaklah pembunuh) membayar tebusan yang diserahkan kepada keluarganya serta memerdekakan hamba sahaya mukminah. Siapa yang tidak mendapatkan (hamba sahaya) hendaklah berpuasa dua bulan berturut-turut sebagai (ketetapan) cara bertobat dari Allah. Allah Maha Mengetahui lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "4:104",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:111",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:128",
+     "official": "…cuh) sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…cuh) sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "4:130",
+     "official": "…an (karunia)-Nya. Allah Maha⟦ Luas (karunia-Nya) lagi Maha B⟧ijaksana.",
+     "other": "…an (karunia)-Nya. Allah Maha⟦luas (karunia-Nya) lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "4:131",
+     "official": "…yang ada di bumi. Allah Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…yang ada di bumi. Allah Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "4:133",
+     "official": "…gai penggantimu). Allah Maha⟦ K⟧uasa berbuat demikian.",
+     "other": "…gai penggantimu). Allah Maha⟦k⟧uasa berbuat demikian."
+    },
+    {
+     "k": "4:135",
+     "official": "…si), sesungguhnya Allah Maha⟦ T⟧eliti terhadap segala apa ya…",
+     "other": "…si), sesungguhnya Allah Maha⟦t⟧eliti terhadap segala apa ya…"
+    },
+    {
+     "k": "4:149",
+     "official": "… Allah Maha Pemaaf lagi Maha⟦ K⟧uasa.",
+     "other": "… Allah Maha Pemaaf lagi Maha⟦k⟧uasa."
+    },
+    {
+     "k": "4:158",
+     "official": "…) ke hadirat-Nya. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…) ke hadirat-Nya. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "4:165",
+     "official": "⟦(Kami mengutus) rasul-rasul sebagai pembawa berita gembira dan pemberi peringatan agar tidak ada alasan bagi manusia untuk membantah Allah setelah rasul-rasul itu (diutus). Allah Maha Perkasa lagi Maha B⟧ijaksana.",
+     "other": "⟦Kami mengutus) rasul-rasul sebagai pembawa berita gembira dan pemberi peringatan agar tidak ada alasan bagi manusia untuk membantah Allah setelah rasul-rasul itu (diutus). Allah Mahaperkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "4:170",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "4:171",
+     "official": "…ah Tuhan Yang Maha Esa. Maha⟦ S⟧uci Dia dari (anggapan) memp…",
+     "other": "…ah Tuhan Yang Maha Esa. Maha⟦s⟧uci Dia dari (anggapan) memp…"
+    },
+    {
+     "k": "5:8",
+     "official": "…lah. Sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…lah. Sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "5:17",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng Dia kehendaki. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "5:19",
+     "official": "…mberi peringatan. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…mberi peringatan. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "5:37",
+     "official": "… Bagi mereka azab yang kekal⟦.⟧",
+     "other": "… Bagi mereka azab yang kekal⟦⟧"
+    },
+    {
+     "k": "5:38",
+     "official": "…ksaan dari Allah. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ksaan dari Allah. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "5:40",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng Dia kehendaki. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "5:54",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ L⟧uas (pemberian-Nya) lagi Mah…",
+     "other": "…ng Dia kehendaki. Allah Maha⟦l⟧uas (pemberian-Nya) lagi Mah…"
+    },
+    {
+     "k": "5:69",
+     "official": "… beriman kepada Allah, hari ⟦Akhir⟧, dan beramal saleh, tidak a…",
+     "other": "… beriman kepada Allah, hari ⟦kemudian⟧, dan beramal saleh, tidak a…"
+    },
+    {
+     "k": "5:95",
+     "official": "…akan menyiksanya. Allah Maha⟦ P⟧erkasa lagi Maha Memiliki (k…",
+     "other": "…akan menyiksanya. Allah Maha⟦p⟧erkasa lagi Maha Memiliki (k…"
+    },
+    {
+     "k": "5:103",
+     "official": "…an) menyangkut baḥīrah, sā⟦’i⟧bah, waṣīlah, dan ḥām. Aka…",
+     "other": "…an) menyangkut baḥīrah, sā⟦i’⟧bah, waṣīlah, dan ḥām. Aka…"
+    },
+    {
+     "k": "5:116",
+     "official": "…’” Dia (Isa) menjawab, “Maha⟦ S⟧uci Engkau, tidak patut bagi…",
+     "other": "…’” Dia (Isa) menjawab, “Maha⟦s⟧uci Engkau, tidak patut bagi…"
+    },
+    {
+     "k": "5:118",
+     "official": "…ngguhnya Engkaulah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…ngguhnya Engkaulah Yang Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "5:120",
+     "official": "…ng ada di dalamnya. Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng ada di dalamnya. Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "6:17",
+     "official": "… kebaikan kepadamu, Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "… kebaikan kepadamu, Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "6:37",
+     "official": "…ah, “Sesungguhnya Allah Maha⟦ K⟧uasa menurunkan suatu bukti …",
+     "other": "…ah, “Sesungguhnya Allah Maha⟦k⟧uasa menurunkan suatu bukti …"
+    },
+    {
+     "k": "6:47",
+     "official": "…-tiba atau terang-terangan, ⟦⟧adakah yang dibinasakan (All…",
+     "other": "…-tiba atau terang-terangan, ⟦maka ⟧adakah yang dibinasakan (All…"
+    },
+    {
+     "k": "6:59",
+     "official": "…dalam kitab yang nyata (Lauh⟦ulm⟧ahfuz).",
+     "other": "…dalam kitab yang nyata (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "6:65",
+     "official": "…Muhammad), “Dialah Yang Maha⟦ K⟧uasa mengirimkan azab kepada…",
+     "other": "…Muhammad), “Dialah Yang Maha⟦k⟧uasa mengirimkan azab kepada…"
+    },
+    {
+     "k": "6:73",
+     "official": "…yang nyata. Dialah Yang Maha⟦ Bijaksana lagi Maha T⟧eliti.",
+     "other": "…yang nyata. Dialah Yang Maha⟦bijaksana lagi Mahat⟧eliti."
+    },
+    {
+     "k": "6:83",
+     "official": "…t. Sesungguhnya Tuhanmu Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "…t. Sesungguhnya Tuhanmu Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "6:96",
+     "official": "…ah ketetapan Allah Yang Maha⟦ P⟧erkasa lagi Maha Mengetahui.",
+     "other": "…ah ketetapan Allah Yang Maha⟦p⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "6:100",
+     "official": "…pa (dasar) pengetahuan. Maha⟦ Suci dan Maha T⟧inggi Dia dari sifat-sifat y…",
+     "other": "…pa (dasar) pengetahuan. Maha⟦suci dan Mahat⟧inggi Dia dari sifat-sifat y…"
+    },
+    {
+     "k": "6:103",
+     "official": "…ihatan itu. Dialah Yang Maha⟦ Halus lagi Maha T⟧eliti.",
+     "other": "…ihatan itu. Dialah Yang Maha⟦halus lagi Mahat⟧eliti."
+    },
+    {
+     "k": "6:106",
+     "official": "Ikutilah apa ⟦(Al-Qur'an) yang telah diwahyukan kepadamu (Nabi Muhammad) dari Tuhanmu. Tidak ada tuhan selain Dia. Berpalinglah pula⟧ dari orang-orang musyrik.",
+     "other": "Ikutilah apa ⟦yang telah diwahyukan kepadamu (Nabi Muhammad bahwa) tidak ada tuhan selain Dia dan berpalinglah⟧ dari orang-orang musyrik."
+    },
+    {
+     "k": "6:128",
+     "official": "….” Sesungguhnya Tuhanmu Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "….” Sesungguhnya Tuhanmu Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "6:133",
+     "official": "Tuhanmulah Yang Maha⟦ K⟧aya lagi penuh rahmat. Jika …",
+     "other": "Tuhanmulah Yang Maha⟦k⟧aya lagi penuh rahmat. Jika …"
+    },
+    {
+     "k": "6:137",
+     "official": "…ngan) yang mereka ada-adakan⟦⟧",
+     "other": "…ngan) yang mereka ada-adakan⟦.⟧"
+    },
+    {
+     "k": "6:139",
+     "official": "…ereka. Sesungguhnya Dia Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "…ereka. Sesungguhnya Dia Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "6:146",
+     "official": "…nnya. Sesungguhnya Kami Maha⟦ Benar⟧",
+     "other": "…nnya. Sesungguhnya Kami Maha⟦benar.⟧"
+    },
+    {
+     "k": "6:151",
+     "official": "…-Nya dengan apa pun, berbuat⟦⟧baiklah kepada kedua orang t…",
+     "other": "…-Nya dengan apa pun, berbuat⟦ ⟧baiklah kepada kedua orang t…"
+    },
+    {
+     "k": "7:10",
+     "official": "…edikit sekali kamu bersyukur⟦⟧",
+     "other": "…edikit sekali kamu bersyukur⟦.⟧"
+    },
+    {
+     "k": "7:54",
+     "official": "…penciptaan dan urusan. Maha ⟦B⟧erlimpah anugerah Allah, Tuh…",
+     "other": "…penciptaan dan urusan. Maha ⟦b⟧erlimpah anugerah Allah, Tuh…"
+    },
+    {
+     "k": "7:73",
+     "official": "⟦⟧Kami telah mengutus) kepada …",
+     "other": "⟦(⟧Kami telah mengutus) kepada …"
+    },
+    {
+     "k": "7:143",
+     "official": "…sa sadar, dia berkata, “Maha⟦ S⟧uci Engkau. Aku bertobat kep…",
+     "other": "…sa sadar, dia berkata, “Maha⟦s⟧uci Engkau. Aku bertobat kep…"
+    },
+    {
+     "k": "7:190",
+     "official": "…an kepada mereka. Maka, Maha⟦ T⟧inggi Allah dari apa yang me…",
+     "other": "…an kepada mereka. Maka, Maha⟦t⟧inggi Allah dari apa yang me…"
+    },
+    {
+     "k": "7:206",
+     "official": "Sesungguhnya ⟦(malaikat)⟧ yang ada di sisi Tuhanmu ti…",
+     "other": "Sesungguhnya ⟦malaikat⟧ yang ada di sisi Tuhanmu ti…"
+    },
+    {
+     "k": "8:10",
+     "official": "…lah. Sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…lah. Sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "8:25",
+     "official": "… Ketahuilah bahwa Allah Maha⟦ K⟧eras hukuman-Nya.",
+     "other": "… Ketahuilah bahwa Allah Maha⟦k⟧eras hukuman-Nya."
+    },
+    {
+     "k": "8:41",
+     "official": "…unya dua pasukan. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…unya dua pasukan. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "8:49",
+     "official": "…lah, sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…lah, sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "8:52",
+     "official": "…nya. Sesungguhnya Allah Maha⟦ K⟧uat lagi sangat keras hukuma…",
+     "other": "…nya. Sesungguhnya Allah Maha⟦k⟧uat lagi sangat keras hukuma…"
+    },
+    {
+     "k": "8:63",
+     "official": "…ereka. Sesungguhnya Dia Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ereka. Sesungguhnya Dia Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "8:67",
+     "official": "…khirat (untukmu). Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…khirat (untukmu). Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "8:71",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:15",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:28",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:31",
+     "official": "…k ada tuhan selain Dia. Maha⟦ S⟧uci Dia dari apa yang mereka…",
+     "other": "…k ada tuhan selain Dia. Maha⟦s⟧uci Dia dari apa yang mereka…"
+    },
+    {
+     "k": "9:36",
+     "official": "…na) ketetapan Allah (di Lauh⟦ulm⟧ahfuz) pada waktu Dia mencip…",
+     "other": "…na) ketetapan Allah (di Lauh⟦ M⟧ahfuz) pada waktu Dia mencip…"
+    },
+    {
+     "k": "9:39",
+     "official": "…-Nya sedikit pun. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…-Nya sedikit pun. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "9:40",
+     "official": "…ng paling tinggi. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ng paling tinggi. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "9:60",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:71",
+     "official": "…lah. Sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…lah. Sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "9:97",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:106",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "9:110",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "10:10",
+     "official": "…h “Subhānakallāhumma” (‘Maha⟦ S⟧uci Engkau, ya Tuhan kami’) …",
+     "other": "…h “Subhānakallāhumma” (‘Maha⟦s⟧uci Engkau, ya Tuhan kami’) …"
+    },
+    {
+     "k": "10:18",
+     "official": "…ang tidak Dia ketahui?” Maha⟦ Suci dan Maha T⟧inggi Dia dari apa yang mere…",
+     "other": "…ang tidak Dia ketahui?” Maha⟦suci dan Mahat⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "10:20",
+     "official": "…ang yang menunggu bersamamu.⟦⟧",
+     "other": "…ang yang menunggu bersamamu.⟦”⟧"
+    },
+    {
+     "k": "10:61",
+     "official": "…dalam kitab yang nyata (Lauh⟦ulm⟧ahfuz).",
+     "other": "…dalam kitab yang nyata (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "10:68",
+     "official": "…Allah mengangkat anak.” Maha⟦ Suci Dia. Dialah Yang Maha K⟧aya. Milik-Nyalah apa yang a…",
+     "other": "…Allah mengangkat anak.” Maha⟦suci Dia. Dialah Yang Mahak⟧aya. Milik-Nyalah apa yang a…"
+    },
+    {
+     "k": "11:1",
+     "official": "… dari sisi (Allah) Yang Maha⟦ Bijaksana lagi Maha T⟧eliti.",
+     "other": "… dari sisi (Allah) Yang Maha⟦bijaksana lagi Mahat⟧eliti."
+    },
+    {
+     "k": "11:4",
+     "official": "…Allahlah kembalimu. Dia Maha⟦ K⟧uasa atas segala sesuatu.”",
+     "other": "…Allahlah kembalimu. Dia Maha⟦k⟧uasa atas segala sesuatu.”"
+    },
+    {
+     "k": "11:6",
+     "official": "…dalam Kitab yang nyata (Lauh⟦ulm⟧ahfuz).",
+     "other": "…dalam Kitab yang nyata (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "11:66",
+     "official": "…ya Tuhanmu, Dialah Yang Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "…ya Tuhanmu, Dialah Yang Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "11:111",
+     "official": "…ereka. Sesungguhnya Dia Maha⟦ T⟧eliti terhadap apa yang mere…",
+     "other": "…ereka. Sesungguhnya Dia Maha⟦t⟧eliti terhadap apa yang mere…"
+    },
+    {
+     "k": "12:6",
+     "official": "…mu Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…mu Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "12:8",
+     "official": "(Ingatlah⟦⟧) ketika mereka berkata, “Se…",
+     "other": "(Ingatlah⟦,⟧) ketika mereka berkata, “Se…"
+    },
+    {
+     "k": "12:31",
+     "official": "…endiri seraya berkata, “Maha⟦ S⟧empurna Allah. Ini bukanlah …",
+     "other": "…endiri seraya berkata, “Maha⟦s⟧empurna Allah. Ini bukanlah …"
+    },
+    {
+     "k": "12:39",
+     "official": "…llah Yang Maha Esa lagi Maha⟦ P⟧erkasa?",
+     "other": "…llah Yang Maha Esa lagi Maha⟦p⟧erkasa?"
+    },
+    {
+     "k": "12:51",
+     "official": "…inya?” Mereka berkata, “Maha⟦ Sempurna Allah.⟧ Kami tidak mengetahui sesua…",
+     "other": "…inya?” Mereka berkata, “Maha⟦sempurna Allah,⟧ Kami tidak mengetahui sesua…"
+    },
+    {
+     "k": "12:83",
+     "official": "…ng Maha Mengetahui lagi Maha⟦ B⟧ijaksana.”",
+     "other": "…ng Maha Mengetahui lagi Maha⟦b⟧ijaksana.”"
+    },
+    {
+     "k": "12:100",
+     "official": "…u. Sesungguhnya Tuhanku Maha⟦ Lembut terhadap apa yang Dia kehendaki. Sesungguhnya Dialah Yang Maha Mengetahui lagi Maha B⟧ijaksana.",
+     "other": "…u. Sesungguhnya Tuhanku Maha⟦lembut terhadap apa yang Dia kehendaki. Sesungguhnya Dialah Yang Maha Mengetahui lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "12:108",
+     "official": "…engan bukti yang nyata. Maha⟦ S⟧uci Allah dan aku tidak term…",
+     "other": "…engan bukti yang nyata. Maha⟦s⟧uci Allah dan aku tidak term…"
+    },
+    {
+     "k": "13:9",
+     "official": "… yang nyata. (Dia) Yang Maha⟦ Besar lagi Maha T⟧inggi.",
+     "other": "… yang nyata. (Dia) Yang Maha⟦besar lagi Mahat⟧inggi."
+    },
+    {
+     "k": "13:13",
+     "official": "…saan Allah, padahal Dia Maha⟦ K⟧eras hukuman-Nya.",
+     "other": "…saan Allah, padahal Dia Maha⟦k⟧eras hukuman-Nya."
+    },
+    {
+     "k": "13:16",
+     "official": "…alah Yang Maha Esa lagi Maha⟦ P⟧erkasa.”",
+     "other": "…alah Yang Maha Esa lagi Maha⟦p⟧erkasa.”"
+    },
+    {
+     "k": "13:39",
+     "official": "…h terdapat Ummul-Kitāb (Lauh⟦ulm⟧ahfuz).",
+     "other": "…h terdapat Ummul-Kitāb (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "13:41",
+     "official": "…olak ketetapan-Nya; Dia Maha⟦ C⟧epat perhitungan-Nya.",
+     "other": "…olak ketetapan-Nya; Dia Maha⟦c⟧epat perhitungan-Nya."
+    },
+    {
+     "k": "14:1",
+     "official": "…menuju jalan Tuhan Yang Maha⟦ P⟧erkasa lagi Maha Terpuji.",
+     "other": "…menuju jalan Tuhan Yang Maha⟦p⟧erkasa lagi Maha Terpuji."
+    },
+    {
+     "k": "14:4",
+     "official": "…ima petunjuk). Dia Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ima petunjuk). Dia Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "14:8",
+     "official": "…uhnya Allah benar-benar Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…uhnya Allah benar-benar Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "14:35",
+     "official": "(Ingatlah)⟦⟧ ketika Ibrahim berdoa, “Ya …",
+     "other": "(Ingatlah)⟦,⟧ ketika Ibrahim berdoa, “Ya …"
+    },
+    {
+     "k": "14:47",
+     "official": "…Nya. Sesungguhnya Allah Maha⟦ P⟧erkasa lagi mempunyai pembal…",
+     "other": "…Nya. Sesungguhnya Allah Maha⟦p⟧erkasa lagi mempunyai pembal…"
+    },
+    {
+     "k": "14:48",
+     "official": "…llah Yang Maha Esa lagi Maha⟦ P⟧erkasa.",
+     "other": "…llah Yang Maha Esa lagi Maha⟦p⟧erkasa."
+    },
+    {
+     "k": "14:51",
+     "official": "…kan. Sesungguhnya Allah Maha⟦ C⟧epat perhitungan(-Nya).",
+     "other": "…kan. Sesungguhnya Allah Maha⟦c⟧epat perhitungan(-Nya)."
+    },
+    {
+     "k": "15:25",
+     "official": "…ereka. Sesungguhnya Dia Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "…ereka. Sesungguhnya Dia Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "15:29",
+     "official": "…u kepadanya dengan bersujud.⟦”⟧",
+     "other": "…u kepadanya dengan bersujud.⟦⟧"
+    },
+    {
+     "k": "15:80",
+     "official": "Sesungguhnya penduduk ⟦(negeri)⟧ Hijr benar-benar telah mend…",
+     "other": "Sesungguhnya penduduk ⟦negeri⟧ Hijr benar-benar telah mend…"
+    },
+    {
+     "k": "15:92",
+     "official": "…i akan menanyai mereka semua⟦⟧",
+     "other": "…i akan menanyai mereka semua⟦,⟧"
+    },
+    {
+     "k": "15:98",
+     "official": "…bihlah dengan memuji Tuhanmu⟦,⟧ jadilah engkau termasuk ora…",
+     "other": "…bihlah dengan memuji Tuhanmu⟦ dan⟧ jadilah engkau termasuk ora…"
+    },
+    {
+     "k": "16:1",
+     "official": "…cepat (kedatangan)-nya. Maha⟦ Suci dan Maha T⟧inggi Dia dari apa yang mere…",
+     "other": "…cepat (kedatangan)-nya. Maha⟦suci dan Mahat⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "16:3",
+     "official": "…it dan bumi dengan hak. Maha⟦ T⟧inggi Dia dari apa yang mere…",
+     "other": "…it dan bumi dengan hak. Maha⟦t⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "16:57",
+     "official": "…ah anak-anak perempuan; Maha⟦ S⟧uci Dia, sedangkan untuk mer…",
+     "other": "…ah anak-anak perempuan; Maha⟦s⟧uci Dia, sedangkan untuk mer…"
+    },
+    {
+     "k": "16:60",
+     "official": "…ah mempunyai sifat Yang Maha⟦ Tinggi. Dia Maha Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ah mempunyai sifat Yang Maha⟦tinggi. Dia Mahaperkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "16:70",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ K⟧uasa.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦k⟧uasa."
+    },
+    {
+     "k": "16:77",
+     "official": "…gi). Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…gi). Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "16:112",
+     "official": "… rezekinya datang kepadanya ⟦ber⟧limpah ruah dari setiap temp…",
+     "other": "… rezekinya datang kepadanya ⟦me⟧limpah ruah dari setiap temp…"
+    },
+    {
+     "k": "17:1",
+     "official": "Maha⟦ S⟧uci (Allah) yang telah mempe…",
+     "other": "Maha⟦s⟧uci (Allah) yang telah mempe…"
+    },
+    {
+     "k": "17:17",
+     "official": "…uhanmu sebagai Zat Yang Maha⟦ T⟧eliti lagi Maha Melihat dosa…",
+     "other": "…uhanmu sebagai Zat Yang Maha⟦t⟧eliti lagi Maha Melihat dosa…"
+    },
+    {
+     "k": "17:23",
+     "official": "…anjut dalam pemeliharaanmu, ⟦⟧sekali-kali janganlah engkau…",
+     "other": "…anjut dalam pemeliharaanmu, ⟦maka ⟧sekali-kali janganlah engkau…"
+    },
+    {
+     "k": "17:30",
+     "official": "…daki). Sesungguhnya Dia Maha⟦ T⟧eliti lagi Maha Melihat hamb…",
+     "other": "…daki). Sesungguhnya Dia Maha⟦t⟧eliti lagi Maha Melihat hamb…"
+    },
+    {
+     "k": "17:43",
+     "official": "Maha⟦ Suci dan Maha T⟧inggi Dia dari apa yang mere…",
+     "other": "Maha⟦suci dan Mahat⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "17:58",
+     "official": "…ertulis di dalam Kitab (Lauh⟦ulm⟧ahfuz).",
+     "other": "…ertulis di dalam Kitab (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "17:93",
+     "official": "…anlah (Nabi Muhammad), “Maha⟦ S⟧uci Tuhanku. Bukankah aku in…",
+     "other": "…anlah (Nabi Muhammad), “Maha⟦s⟧uci Tuhanku. Bukankah aku in…"
+    },
+    {
+     "k": "17:99",
+     "official": "… langit dan bumi adalah Maha⟦ Kuasa menciptakan yang serupa dengan mereka dan Maha K⟧uasa menetapkan ajal (kemati…",
+     "other": "… langit dan bumi adalah Maha⟦kuasa menciptakan yang serupa dengan mereka dan Mahak⟧uasa menetapkan ajal (kemati…"
+    },
+    {
+     "k": "17:108",
+     "official": "Mereka berkata, “Maha⟦ S⟧uci Tuhan kami. Sesungguhnya…",
+     "other": "Mereka berkata, “Maha⟦s⟧uci Tuhan kami. Sesungguhnya…"
+    },
+    {
+     "k": "18:2",
+     "official": "(Dia ⟦⟧menjadikannya kitab) yang lu…",
+     "other": "(Dia ⟦juga ⟧menjadikannya kitab) yang lu…"
+    },
+    {
+     "k": "18:44",
+     "official": "… hanya milik Allah Yang Maha⟦ B⟧enar. Dia adalah (pemberi) p…",
+     "other": "… hanya milik Allah Yang Maha⟦b⟧enar. Dia adalah (pemberi) p…"
+    },
+    {
+     "k": "18:45",
+     "official": "…ngkan oleh angin. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ngkan oleh angin. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "19:35",
+     "official": "…i Allah mempunyai anak. Maha⟦ S⟧uci Dia. Apabila hendak mene…",
+     "other": "…i Allah mempunyai anak. Maha⟦s⟧uci Dia. Apabila hendak mene…"
+    },
+    {
+     "k": "19:47",
+     "official": "…hanku. Sesungguhnya Dia Maha⟦ B⟧aik kepadaku.",
+     "other": "…hanku. Sesungguhnya Dia Maha⟦b⟧aik kepadaku."
+    },
+    {
+     "k": "19:65",
+     "official": "…, sembahlah Dia dan berteguh⟦⟧hatilah dalam beribadah kepa…",
+     "other": "…, sembahlah Dia dan berteguh⟦ ⟧hatilah dalam beribadah kepa…"
+    },
+    {
+     "k": "20:52",
+     "official": "… di dalam sebuah Kitab (Lauh⟦ulm⟧ahfuz). Tuhanku tidak akan s…",
+     "other": "… di dalam sebuah Kitab (Lauh⟦ M⟧ahfuz). Tuhanku tidak akan s…"
+    },
+    {
+     "k": "20:111",
+     "official": "…di hadapan (Allah) Yang Maha⟦ H⟧idup lagi Maha Mengurus. Sun…",
+     "other": "…di hadapan (Allah) Yang Maha⟦h⟧idup lagi Maha Mengurus. Sun…"
+    },
+    {
+     "k": "20:114",
+     "official": "Maha⟦ T⟧inggi Allah, Raja yang seben…",
+     "other": "Maha⟦t⟧inggi Allah, Raja yang seben…"
+    },
+    {
+     "k": "21:22",
+     "official": "… keduanya telah binasa. Maha⟦ S⟧uci Allah, Tuhan pemilik ʻAr…",
+     "other": "… keduanya telah binasa. Maha⟦s⟧uci Allah, Tuhan pemilik ʻAr…"
+    },
+    {
+     "k": "21:26",
+     "official": "…alaikat) sebagai anak.” Maha⟦ S⟧uci Dia. Sebaliknya, mereka …",
+     "other": "…alaikat) sebagai anak.” Maha⟦s⟧uci Dia. Sebaliknya, mereka …"
+    },
+    {
+     "k": "21:78",
+     "official": "⟦(⟧Ingatlah) Daud dan Sulaiman …",
+     "other": "⟦⟧Ingatlah) Daud dan Sulaiman …"
+    },
+    {
+     "k": "21:87",
+     "official": "…da tuhan selain Engkau. Maha⟦ S⟧uci Engkau. Sesungguhnya aku…",
+     "other": "…da tuhan selain Engkau. Maha⟦s⟧uci Engkau. Sesungguhnya aku…"
+    },
+    {
+     "k": "21:105",
+     "official": "…ulis) di dalam aż-Żikr (Lauh⟦ulm⟧ahfuz) bahwa bumi ini akan d…",
+     "other": "…ulis) di dalam aż-Żikr (Lauh⟦ M⟧ahfuz) bahwa bumi ini akan d…"
+    },
+    {
+     "k": "22:6",
+     "official": "…hnya Allah, Dialah yang Maha⟦ Benar dan sesungguhnya Dia menghidupkan orang-orang yang mati dan sesungguhnya Dia Maha K⟧uasa atas segala sesuatu.",
+     "other": "…hnya Allah, Dialah yang Maha⟦benar dan sesungguhnya Dia menghidupkan orang-orang yang mati dan sesungguhnya Dia Mahak⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "22:39",
+     "official": "…uhnya Allah benar-benar Maha⟦ K⟧uasa membela mereka.",
+     "other": "…uhnya Allah benar-benar Maha⟦k⟧uasa membela mereka."
+    },
+    {
+     "k": "22:40",
+     "official": "…uhnya Allah benar-benar Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "…uhnya Allah benar-benar Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "22:52",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana,",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana,"
+    },
+    {
+     "k": "22:62",
+     "official": "…ah, Dialah (Tuhan) Yang Maha⟦ Benar dan apa saja yang mereka seru selain Dia itulah yang batil. Sesungguhnya Allah, Dialah Yang Maha Tinggi lagi Maha B⟧esar.",
+     "other": "…ah, Dialah (Tuhan) Yang Maha⟦benar dan apa saja yang mereka seru selain Dia itulah yang batil. Sesungguhnya Allah, Dialah Yang Mahatinggi lagi Mahab⟧esar."
+    },
+    {
+     "k": "22:63",
+     "official": "…jau? Sesungguhnya Allah Maha⟦ Lembut lagi Maha T⟧eliti.",
+     "other": "…jau? Sesungguhnya Allah Maha⟦lembut lagi Mahat⟧eliti."
+    },
+    {
+     "k": "22:64",
+     "official": "…uhnya Allah benar-benar Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…uhnya Allah benar-benar Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "22:70",
+     "official": "…h terdapat dalam Kitab (Lauh⟦ulm⟧ahfuz). Sesungguhnya yang de…",
+     "other": "…h terdapat dalam Kitab (Lauh⟦ M⟧ahfuz). Sesungguhnya yang de…"
+    },
+    {
+     "k": "22:74",
+     "official": "…uhnya Allah benar-benar Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "…uhnya Allah benar-benar Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "23:8",
+     "official": "…hara amanat dan janji mereka⟦⟧",
+     "other": "…hara amanat dan janji mereka⟦.⟧"
+    },
+    {
+     "k": "23:9",
+     "official": "⟦serta o⟧rang-orang yang memelihara s…",
+     "other": "⟦O⟧rang-orang yang memelihara s…"
+    },
+    {
+     "k": "23:14",
+     "official": "… yang (berbentuk) lain. Maha⟦ S⟧uci Allah sebaik-baik pencip…",
+     "other": "… yang (berbentuk) lain. Maha⟦s⟧uci Allah sebaik-baik pencip…"
+    },
+    {
+     "k": "23:18",
+     "official": "…i dan sesungguhnya Kami Maha⟦ K⟧uasa melenyapkannya.",
+     "other": "…i dan sesungguhnya Kami Maha⟦k⟧uasa melenyapkannya."
+    },
+    {
+     "k": "23:51",
+     "official": "…) yang baik-baik dan beramal⟦⟧salehlah. Sesungguhnya Aku M…",
+     "other": "…) yang baik-baik dan beramal⟦ ⟧salehlah. Sesungguhnya Aku M…"
+    },
+    {
+     "k": "23:56",
+     "official": "…a mereka? (Tidaklah demikian⟦,)⟧ tetapi mereka tidak menyada…",
+     "other": "…a mereka? (Tidaklah demikian⟦),⟧ tetapi mereka tidak menyada…"
+    },
+    {
+     "k": "23:91",
+     "official": "…kan sebagian yang lain. Maha⟦ S⟧uci Allah dari apa yang mere…",
+     "other": "…kan sebagian yang lain. Maha⟦s⟧uci Allah dari apa yang mere…"
+    },
+    {
+     "k": "23:92",
+     "official": "…g gaib dan yang tampak. Maha⟦ T⟧inggi (Allah) dari apa yang …",
+     "other": "…g gaib dan yang tampak. Maha⟦t⟧inggi (Allah) dari apa yang …"
+    },
+    {
+     "k": "23:116",
+     "official": "Maha⟦ T⟧inggi Allah, Raja yang seben…",
+     "other": "Maha⟦t⟧inggi Allah, Raja yang seben…"
+    },
+    {
+     "k": "24:2",
+     "official": "…riman kepada Allah dan hari ⟦Akhir⟧. Hendaklah (pelaksanaan) hu…",
+     "other": "…riman kepada Allah dan hari ⟦Kemudian⟧. Hendaklah (pelaksanaan) hu…"
+    },
+    {
+     "k": "24:10",
+     "official": "…aha Penerima Tobat lagi Maha⟦ B⟧ijaksana, (niscaya kamu akan…",
+     "other": "…aha Penerima Tobat lagi Maha⟦b⟧ijaksana, (niscaya kamu akan…"
+    },
+    {
+     "k": "24:16",
+     "official": "… kita membicarakan ini. Maha⟦ S⟧uci Engkau. Ini adalah keboh…",
+     "other": "… kita membicarakan ini. Maha⟦s⟧uci Engkau. Ini adalah keboh…"
+    },
+    {
+     "k": "24:18",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "24:25",
+     "official": "…ahwa sesungguhnya Allah Maha⟦ B⟧enar lagi Maha Menjelaskan.",
+     "other": "…ahwa sesungguhnya Allah Maha⟦b⟧enar lagi Maha Menjelaskan."
+    },
+    {
+     "k": "24:30",
+     "official": "…eka. Sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang mere…",
+     "other": "…eka. Sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang mere…"
+    },
+    {
+     "k": "24:32",
+     "official": "…ngan karunia-Nya. Allah Maha⟦ L⟧uas (pemberian-Nya) lagi Mah…",
+     "other": "…ngan karunia-Nya. Allah Maha⟦l⟧uas (pemberian-Nya) lagi Mah…"
+    },
+    {
+     "k": "24:45",
+     "official": "…aki. Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…aki. Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "24:53",
+     "official": "…aik. Sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…aik. Sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "24:58",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "24:59",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "25:1",
+     "official": "Maha ⟦ber⟧limpah anugerah (Allah) yang…",
+     "other": "Maha ⟦me⟧limpah anugerah (Allah) yang…"
+    },
+    {
+     "k": "25:10",
+     "official": "Maha ⟦ber⟧limpah anugerah (Allah) yang…",
+     "other": "Maha ⟦me⟧limpah anugerah (Allah) yang…"
+    },
+    {
+     "k": "25:18",
+     "official": "…isembah itu) menjawab, “Maha⟦ S⟧uci Engkau. Tidaklah pantas …",
+     "other": "…isembah itu) menjawab, “Maha⟦s⟧uci Engkau. Tidaklah pantas …"
+    },
+    {
+     "k": "25:54",
+     "official": "…endaan). Tuhanmu adalah Maha⟦ K⟧uasa.",
+     "other": "…endaan). Tuhanmu adalah Maha⟦k⟧uasa."
+    },
+    {
+     "k": "25:58",
+     "official": "…lah kepada (Allah) Yang Maha⟦ H⟧idup yang tidak mati dan ber…",
+     "other": "…lah kepada (Allah) Yang Maha⟦h⟧idup yang tidak mati dan ber…"
+    },
+    {
+     "k": "25:59",
+     "official": "…a bersemayam di atas ʻArasy.⟦⟧ (Dialah) Yang Maha Pengasih…",
+     "other": "…a bersemayam di atas ʻArasy.⟦535])⟧ (Dialah) Yang Maha Pengasih…"
+    },
+    {
+     "k": "25:61",
+     "official": "Maha ⟦M⟧emberkahi (Allah) yang menja…",
+     "other": "Maha ⟦m⟧emberkahi (Allah) yang menja…"
+    },
+    {
+     "k": "26:9",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:68",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:104",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:122",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:140",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:159",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:175",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:191",
+     "official": "…Dialah yang benar-benar Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…Dialah yang benar-benar Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "26:217",
+     "official": "…lah kepada (Allah) Yang Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…lah kepada (Allah) Yang Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "27:6",
+     "official": "… dari sisi (Allah) Yang Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "… dari sisi (Allah) Yang Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "27:8",
+     "official": "…tarnya telah diberkahi. Maha⟦ S⟧uci Allah, Tuhan semesta ala…",
+     "other": "…tarnya telah diberkahi. Maha⟦s⟧uci Allah, Tuhan semesta ala…"
+    },
+    {
+     "k": "27:9",
+     "official": "…a Aku adalah Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…a Aku adalah Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "27:40",
+     "official": "…ka sesungguhnya Tuhanku Maha⟦ Kaya lagi Maha M⟧ulia.”",
+     "other": "…ka sesungguhnya Tuhanku Maha⟦kaya lagi Maham⟧ulia.”"
+    },
+    {
+     "k": "27:54",
+     "official": "…mu mengetahui (kekejiannya)?⟦⟧",
+     "other": "…mu mengetahui (kekejiannya)?⟦”⟧"
+    },
+    {
+     "k": "27:63",
+     "official": "…n (lain) bersama Allah? Maha⟦ T⟧inggi Allah terhadap apa yan…",
+     "other": "…n (lain) bersama Allah? Maha⟦t⟧inggi Allah terhadap apa yan…"
+    },
+    {
+     "k": "27:75",
+     "official": "…dalam kitab yang nyata (Lauh⟦ulm⟧ahfuz).",
+     "other": "…dalam kitab yang nyata (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "27:78",
+     "official": "…utusan-Nya. Dialah Yang Maha⟦ P⟧erkasa lagi Maha Mengetahui.",
+     "other": "…utusan-Nya. Dialah Yang Maha⟦p⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "27:88",
+     "official": "…purna. Sesungguhnya Dia Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…purna. Sesungguhnya Dia Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "28:47",
+     "official": "…k akan ada rasul yang diutus⟦.⟧)",
+     "other": "…k akan ada rasul yang diutus⟦⟧)"
+    },
+    {
+     "k": "28:68",
+     "official": "…da pilihan bagi mereka. Maha⟦ S⟧uci Allah dan Maha Tinggi Di…",
+     "other": "…da pilihan bagi mereka. Maha⟦s⟧uci Allah dan Maha Tinggi Di…"
+    },
+    {
+     "k": "28:77",
+     "official": "…n bagianmu di dunia. Berbuat⟦⟧baiklah (kepada orang lain) …",
+     "other": "…n bagianmu di dunia. Berbuat⟦ ⟧baiklah (kepada orang lain) …"
+    },
+    {
+     "k": "29:6",
+     "official": "…uhnya Allah benar-benar Maha⟦ K⟧aya (tidak memerlukan suatu …",
+     "other": "…uhnya Allah benar-benar Maha⟦k⟧aya (tidak memerlukan suatu …"
+    },
+    {
+     "k": "29:10",
+     "official": "…a itu seperti siksaan Allah.⟦⟧ Akan tetapi, jika datang pe…",
+     "other": "…a itu seperti siksaan Allah.⟦[570])⟧ Akan tetapi, jika datang pe…"
+    },
+    {
+     "k": "29:20",
+     "official": "…ak). Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ak). Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "29:26",
+     "official": "…esungguhnya Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…esungguhnya Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "29:42",
+     "official": "…selain Dia. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…selain Dia. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "30:3",
+     "official": "di negeri yang terdekat⟦ ⟧dan mereka setelah kekalahan…",
+     "other": "di negeri yang terdekat⟦⟧dan mereka setelah kekalahan…"
+    },
+    {
+     "k": "30:5",
+     "official": "…yang Dia kehendaki. Dia Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…yang Dia kehendaki. Dia Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "30:27",
+     "official": "…an di bumi. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…an di bumi. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "30:40",
+     "official": "…uatu yang demikian itu? Maha⟦ Suci dan Maha T⟧inggi Dia dari apa yang mere…",
+     "other": "…uatu yang demikian itu? Maha⟦suci dan Mahat⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "30:50",
+     "official": "…ng yang telah mati. Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng yang telah mati. Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "30:54",
+     "official": "…ia Maha Mengetahui lagi Maha⟦ K⟧uasa.",
+     "other": "…ia Maha Mengetahui lagi Maha⟦k⟧uasa."
+    },
+    {
+     "k": "31:9",
+     "official": "…i Allah yang benar. Dia Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…i Allah yang benar. Dia Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "31:12",
+     "official": "…ur), sesungguhnya Allah Maha⟦ K⟧aya lagi Maha Terpuji.”",
+     "other": "…ur), sesungguhnya Allah Maha⟦k⟧aya lagi Maha Terpuji.”"
+    },
+    {
+     "k": "31:16",
+     "official": "…an). Sesungguhnya Allah Maha⟦ Lembut lagi Maha T⟧eliti.",
+     "other": "…an). Sesungguhnya Allah Maha⟦lembut lagi Mahat⟧eliti."
+    },
+    {
+     "k": "31:26",
+     "official": "…ungguhnya Allahlah Yang Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…ungguhnya Allahlah Yang Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "31:27",
+     "official": "…ya). Sesungguhnya Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ya). Sesungguhnya Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "31:29",
+     "official": "…hwa) sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…hwa) sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "31:30",
+     "official": "…ungguhnya Allahlah Yang Maha⟦ Tinggi lagi Maha B⟧esar.",
+     "other": "…ungguhnya Allahlah Yang Maha⟦tinggi lagi Mahab⟧esar."
+    },
+    {
+     "k": "31:34",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ T⟧eliti.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦t⟧eliti."
+    },
+    {
+     "k": "32:6",
+     "official": "…ib dan yang nyata, Yang Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…ib dan yang nyata, Yang Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "32:12",
+     "official": "⟦S⟧ekiranya kamu melihat orang-…",
+     "other": "⟦Jika s⟧ekiranya kamu melihat orang-…"
+    },
+    {
+     "k": "33:1",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "33:2",
+     "official": "…amu. Sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…amu. Sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "33:25",
+     "official": "… dari peperangan. Allah Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "… dari peperangan. Allah Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "33:27",
+     "official": "…belum kamu injak. Allah Maha⟦ K⟧uasa terhadap segala sesuatu…",
+     "other": "…belum kamu injak. Allah Maha⟦k⟧uasa terhadap segala sesuatu…"
+    },
+    {
+     "k": "33:34",
+     "official": "…mu). Sesungguhnya Allah Maha⟦ Lembut lagi Maha T⟧eliti.",
+     "other": "…mu). Sesungguhnya Allah Maha⟦lembut lagi Mahat⟧eliti."
+    },
+    {
+     "k": "34:1",
+     "official": "…di akhirat. Dialah Yang Maha⟦ Bijaksana lagi Maha T⟧eliti.",
+     "other": "…di akhirat. Dialah Yang Maha⟦bijaksana lagi Mahat⟧eliti."
+    },
+    {
+     "k": "34:3",
+     "official": "…dalam kitab yang jelas (Lauh⟦ulm⟧ahfuz).”",
+     "other": "…dalam kitab yang jelas (Lauh⟦ M⟧ahfuz).”"
+    },
+    {
+     "k": "34:6",
+     "official": "…k ke jalan (Allah) Yang Maha⟦ P⟧erkasa lagi Maha Terpuji.",
+     "other": "…k ke jalan (Allah) Yang Maha⟦p⟧erkasa lagi Maha Terpuji."
+    },
+    {
+     "k": "34:8",
+     "official": "…), tetapi orang-orang yang t⟦id⟧ak beriman kepada akhirat it…",
+     "other": "…), tetapi orang-orang yang t⟦⟧ak beriman kepada akhirat it…"
+    },
+    {
+     "k": "34:15",
+     "official": "Sungguh, pada ⟦(kaum)⟧ Saba’ benar-benar ada suatu…",
+     "other": "Sungguh, pada ⟦kaum⟧ Saba’ benar-benar ada suatu…"
+    },
+    {
+     "k": "34:16",
+     "official": "…n kepada mereka banjir besar⟦⟧ dan Kami ganti kedua kebun …",
+     "other": "…n kepada mereka banjir besar⟦624])⟧ dan Kami ganti kedua kebun …"
+    },
+    {
+     "k": "34:23",
+     "official": "…Kebenaran.” Dialah Yang Maha⟦ Tinggi lagi Maha B⟧esar.",
+     "other": "…Kebenaran.” Dialah Yang Maha⟦tinggi lagi Mahab⟧esar."
+    },
+    {
+     "k": "34:27",
+     "official": "…tapi, Dialah Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…tapi, Dialah Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "34:41",
+     "official": "Malaikat menjawab, “Maha⟦ S⟧uci Engkau. Engkaulah pelind…",
+     "other": "Malaikat menjawab, “Maha⟦s⟧uci Engkau. Engkaulah pelind…"
+    },
+    {
+     "k": "34:50",
+     "official": "…Dia Maha Mendengar lagi Maha⟦ D⟧ekat.”",
+     "other": "…Dia Maha Mendengar lagi Maha⟦d⟧ekat.”"
+    },
+    {
+     "k": "35:1",
+     "official": "…aki. Sesungguhnya Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…aki. Sesungguhnya Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "35:2",
+     "official": "…epaskannya. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…epaskannya. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "35:11",
+     "official": "…itetapkan) dalam Kitab (Lauh⟦ulm⟧ahfuz). Sesungguhnya yang de…",
+     "other": "…itetapkan) dalam Kitab (Lauh⟦ M⟧ahfuz). Sesungguhnya yang de…"
+    },
+    {
+     "k": "35:14",
+     "official": "…erikan oleh Allah) Yang Maha⟦ T⟧eliti.",
+     "other": "…erikan oleh Allah) Yang Maha⟦t⟧eliti."
+    },
+    {
+     "k": "35:15",
+     "official": "…Allah. Hanya Allah Yang Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…Allah. Hanya Allah Yang Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "35:28",
+     "official": "…ama. Sesungguhnya Allah Maha⟦ P⟧erkasa lagi Maha Pengampun.",
+     "other": "…ama. Sesungguhnya Allah Maha⟦p⟧erkasa lagi Maha Pengampun."
+    },
+    {
+     "k": "35:44",
+     "official": "…ia Maha Mengetahui lagi Maha⟦ K⟧uasa.",
+     "other": "…ia Maha Mengetahui lagi Maha⟦k⟧uasa."
+    },
+    {
+     "k": "36:5",
+     "official": "…unkan oleh (Allah) Yang Maha⟦ P⟧erkasa lagi Maha Penyayang,",
+     "other": "…unkan oleh (Allah) Yang Maha⟦p⟧erkasa lagi Maha Penyayang,"
+    },
+    {
+     "k": "36:12",
+     "official": "…kitab induk yang nyata (Lauh⟦ulm⟧ahfuz).",
+     "other": "…kitab induk yang nyata (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "36:22",
+     "official": "…yalah kamu akan dikembalikan⟦?⟧",
+     "other": "…yalah kamu akan dikembalikan⟦.⟧"
+    },
+    {
+     "k": "36:31",
+     "official": "…ka yang telah Kami binasakan⟦?⟧ Mereka (setelah binasa) tid…",
+     "other": "…ka yang telah Kami binasakan⟦.⟧ Mereka (setelah binasa) tid…"
+    },
+    {
+     "k": "36:36",
+     "official": "Maha⟦ S⟧uci (Allah) yang telah menci…",
+     "other": "Maha⟦s⟧uci (Allah) yang telah menci…"
+    },
+    {
+     "k": "36:38",
+     "official": "… ketetapan (Allah) Yang Maha⟦ P⟧erkasa lagi Maha Mengetahui.",
+     "other": "… ketetapan (Allah) Yang Maha⟦p⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "36:69",
+     "official": "…ran dan Al-Qur’an yang jelas⟦⟧",
+     "other": "…ran dan Al-Qur’an yang jelas⟦,⟧"
+    },
+    {
+     "k": "36:83",
+     "official": "Maka, Maha⟦ S⟧uci (Allah) yang di tangan-N…",
+     "other": "Maka, Maha⟦s⟧uci (Allah) yang di tangan-N…"
+    },
+    {
+     "k": "37:35",
+     "official": "… ilāha illallāh” (Tidak ada ⟦tuhan⟧ selain Allah), mereka menyo…",
+     "other": "… ilāha illallāh” (Tidak ada ⟦Tuhan yang wajib disembah⟧ selain Allah), mereka menyo…"
+    },
+    {
+     "k": "37:100",
+     "official": "⟦100. ⟧(Ibrahim berdoa,) “Ya Tuhank…",
+     "other": "⟦⟧(Ibrahim berdoa,) “Ya Tuhank…"
+    },
+    {
+     "k": "37:149",
+     "official": "(Wahai Nabi Muhammad⟦,)⟧ tanyalah mereka (orang-oran…",
+     "other": "(Wahai Nabi Muhammad⟦),⟧ tanyalah mereka (orang-oran…"
+    },
+    {
+     "k": "37:159",
+     "official": "Maha⟦ S⟧uci Allah dari apa yang mere…",
+     "other": "Maha⟦s⟧uci Allah dari apa yang mere…"
+    },
+    {
+     "k": "37:164",
+     "official": "(Malaikat berkata⟦,)⟧ “Tidak satu pun di antara k…",
+     "other": "(Malaikat berkata⟦),⟧ “Tidak satu pun di antara k…"
+    },
+    {
+     "k": "37:180",
+     "official": "Maha⟦ S⟧uci Tuhanmu, Tuhan pemilik k…",
+     "other": "Maha⟦s⟧uci Tuhanmu, Tuhan pemilik k…"
+    },
+    {
+     "k": "37:182",
+     "official": "Segala puji bagi Allah⟦,⟧ Tuhan semesta alam.",
+     "other": "Segala puji bagi Allah⟦⟧ Tuhan semesta alam."
+    },
+    {
+     "k": "38:1",
+     "official": "Ṣād⟦.⟧ demi Al-Qur’an yang mengand…",
+     "other": "Ṣād⟦,⟧ demi Al-Qur’an yang mengand…"
+    },
+    {
+     "k": "38:6",
+     "official": "Lalu⟦,⟧ pergilah pemimpin-pemimpin …",
+     "other": "Lalu⟦⟧ pergilah pemimpin-pemimpin …"
+    },
+    {
+     "k": "38:9",
+     "official": "…aan rahmat Tuhanmu Yang Maha⟦ P⟧erkasa lagi Maha Pemberi?",
+     "other": "…aan rahmat Tuhanmu Yang Maha⟦p⟧erkasa lagi Maha Pemberi?"
+    },
+    {
+     "k": "38:36",
+     "official": "…kan kepadanya angin yang ber⟦⟧embus dengan baik menurut pe…",
+     "other": "…kan kepadanya angin yang ber⟦h⟧embus dengan baik menurut pe…"
+    },
+    {
+     "k": "38:66",
+     "official": "…i antara keduanya, Yang Maha⟦ P⟧erkasa lagi Maha Pengampun.”",
+     "other": "…i antara keduanya, Yang Maha⟦p⟧erkasa lagi Maha Pengampun.”"
+    },
+    {
+     "k": "39:1",
+     "official": "…erasal) dari Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…erasal) dari Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "39:4",
+     "official": "… apa yang Dia ciptakan. Maha⟦ S⟧uci Dia. Dialah Allah Yang M…",
+     "other": "… apa yang Dia ciptakan. Maha⟦s⟧uci Dia. Dialah Allah Yang M…"
+    },
+    {
+     "k": "39:5",
+     "official": "…Ketahuilah, Dialah Yang Maha⟦ P⟧erkasa lagi Maha Pengampun.",
+     "other": "…Ketahuilah, Dialah Yang Maha⟦p⟧erkasa lagi Maha Pengampun."
+    },
+    {
+     "k": "39:37",
+     "official": "…tkannya. Bukankah Allah Maha⟦ P⟧erkasa lagi Maha Memiliki (k…",
+     "other": "…tkannya. Bukankah Allah Maha⟦p⟧erkasa lagi Maha Memiliki (k…"
+    },
+    {
+     "k": "39:54",
+     "official": "… kepada Tuhanmu dan berserah⟦⟧dirilah kepada-Nya sebelum d…",
+     "other": "… kepada Tuhanmu dan berserah⟦ ⟧dirilah kepada-Nya sebelum d…"
+    },
+    {
+     "k": "39:67",
+     "official": "…engan tangan kanan-Nya. Maha⟦ Suci dan Maha T⟧inggi Dia dari apa yang mere…",
+     "other": "…engan tangan kanan-Nya. Maha⟦suci dan Mahat⟧inggi Dia dari apa yang mere…"
+    },
+    {
+     "k": "40:2",
+     "official": "…an) ini dari Allah Yang Maha⟦ P⟧erkasa lagi Maha Mengetahui.",
+     "other": "…an) ini dari Allah Yang Maha⟦p⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "40:8",
+     "official": "…ngguhnya Engkaulah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ngguhnya Engkaulah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "40:12",
+     "official": "…ni) ada pada Allah Yang Maha⟦ Tinggi lagi Maha B⟧esar.”",
+     "other": "…ni) ada pada Allah Yang Maha⟦tinggi lagi Mahab⟧esar.”"
+    },
+    {
+     "k": "40:15",
+     "official": "(Dialah) Yang Maha⟦ T⟧inggi derajat-Nya, yang memi…",
+     "other": "(Dialah) Yang Maha⟦t⟧inggi derajat-Nya, yang memi…"
+    },
+    {
+     "k": "40:22",
+     "official": "…ereka. Sesungguhnya Dia Maha⟦ Kuat lagi Maha K⟧eras hukuman-Nya.",
+     "other": "…ereka. Sesungguhnya Dia Maha⟦kuat lagi Mahak⟧eras hukuman-Nya."
+    },
+    {
+     "k": "40:42",
+     "official": "…u (beriman) kepada Yang Maha⟦ P⟧erkasa lagi Maha Pengampun.",
+     "other": "…u (beriman) kepada Yang Maha⟦p⟧erkasa lagi Maha Pengampun."
+    },
+    {
+     "k": "40:64",
+     "official": "…ikianlah Allah Tuhanmu. Maha⟦ S⟧uci Allah, Tuhan semesta ala…",
+     "other": "…ikianlah Allah Tuhanmu. Maha⟦s⟧uci Allah, Tuhan semesta ala…"
+    },
+    {
+     "k": "41:12",
+     "official": "Lalu, Dia menjadikan⟦nya tujuh langit dalam dua masa dan pada setiap langit Dia mewahyukan urusan masing-masing. Kemudian langit yang paling dekat (dengan bumi), Kami hiasi dengan bintang-bintang sebagai penjagaan (dari setan). Demikianlah ketetapan (Allah) Yang Maha P⟧erkasa lagi Maha Mengetahui.",
+     "other": "Lalu, Dia menjadikan⟦-Nya tujuh langit dalam dua masa dan pada setiap langit Dia mewahyukan urusan masing-masing. Kemudian langit yang paling dekat (dengan bumi), Kami hiasi dengan bintang-bintang sebagai penjagaan (dari setan). Demikianlah ketetapan (Allah) Yang Mahap⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "41:26",
+     "official": "… dapat mengalahkan (mereka).⟦\"⟧",
+     "other": "… dapat mengalahkan (mereka).⟦”⟧"
+    },
+    {
+     "k": "41:38",
+     "official": "…ggan bersujud kepada-Nya), m⟦⟧ereka (malaikat) yang (berad…",
+     "other": "…ggan bersujud kepada-Nya), m⟦aka m⟧ereka (malaikat) yang (berad…"
+    },
+    {
+     "k": "41:39",
+     "official": "… mati. Sesungguhnya Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "… mati. Sesungguhnya Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "41:42",
+     "official": "…urunkan dari Tuhan Yang Maha⟦ B⟧ijaksana lagi Maha Terpuji.",
+     "other": "…urunkan dari Tuhan Yang Maha⟦b⟧ijaksana lagi Maha Terpuji."
+    },
+    {
+     "k": "42:1",
+     "official": "Ḥā Mīm⟦.⟧",
+     "other": "Ḥā Mīm⟦⟧"
+    },
+    {
+     "k": "42:3",
+     "official": "Demikianlah Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana menurunkan wahyu ke…",
+     "other": "Demikianlah Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana menurunkan wahyu ke…"
+    },
+    {
+     "k": "42:4",
+     "official": "…i bumi. Dialah Zat Yang Maha⟦ Tinggi lagi Maha A⟧gung.",
+     "other": "…i bumi. Dialah Zat Yang Maha⟦tinggi lagi Mahaa⟧gung."
+    },
+    {
+     "k": "42:9",
+     "official": "…rang-orang mati dan Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…rang-orang mati dan Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "42:19",
+     "official": "Allah Maha⟦ Lembut terhadap hamba-hamba-Nya. Dia memberi rezeki kepada siapa yang Dia kehendaki. Dia Maha Kuat lagi Maha P⟧erkasa.",
+     "other": "Allah Maha⟦lembut terhadap hamba-hamba-Nya. Dia memberi rezeki kepada siapa yang Dia kehendaki. Dia Mahakuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "42:27",
+     "official": "…entu). Sesungguhnya Dia Maha⟦ T⟧eliti lagi Maha Melihat (kea…",
+     "other": "…entu). Sesungguhnya Dia Maha⟦t⟧eliti lagi Maha Melihat (kea…"
+    },
+    {
+     "k": "42:29",
+     "official": "…rkan pada keduanya. Dia Maha⟦ K⟧uasa mengumpulkan semuanya a…",
+     "other": "…rkan pada keduanya. Dia Maha⟦k⟧uasa mengumpulkan semuanya a…"
+    },
+    {
+     "k": "42:50",
+     "official": "…ia Maha Mengetahui lagi Maha⟦ K⟧uasa.",
+     "other": "…ia Maha Mengetahui lagi Maha⟦k⟧uasa."
+    },
+    {
+     "k": "42:51",
+     "official": "…ndaki. Sesungguhnya Dia Maha⟦ Tinggi lagi Maha B⟧ijaksana.",
+     "other": "…ndaki. Sesungguhnya Dia Maha⟦tinggi lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "43:4",
+     "official": "…a di dalam Ummul Kitāb (Lauh⟦ulm⟧ahfuz) di sisi Kami, benar-b…",
+     "other": "…a di dalam Ummul Kitāb (Lauh⟦ M⟧ahfuz) di sisi Kami, benar-b…"
+    },
+    {
+     "k": "43:9",
+     "official": "…akannya adalah Zat Yang Maha⟦ P⟧erkasa lagi Maha Mengetahui.",
+     "other": "…akannya adalah Zat Yang Maha⟦p⟧erkasa lagi Maha Mengetahui."
+    },
+    {
+     "k": "43:13",
+     "official": "…hanmu dan mengucapkan, “Maha⟦ S⟧uci Zat yang telah menundukk…",
+     "other": "…hanmu dan mengucapkan, “Maha⟦s⟧uci Zat yang telah menundukk…"
+    },
+    {
+     "k": "43:34",
+     "official": "⟦B⟧agi rumah-rumah mereka (Kami…",
+     "other": "⟦Dan, b⟧agi rumah-rumah mereka (Kami…"
+    },
+    {
+     "k": "43:35",
+     "official": "⟦⟧(Kami buatkan pula) perhiasa…",
+     "other": "⟦Dan, ⟧(Kami buatkan pula) perhiasa…"
+    },
+    {
+     "k": "43:47",
+     "official": "…ami, seketika itu mereka men⟦t⟧ertawakannya.",
+     "other": "…ami, seketika itu mereka men⟦⟧ertawakannya."
+    },
+    {
+     "k": "43:60",
+     "official": "…gantimu di bumi secara turun⟦-⟧temurun.",
+     "other": "…gantimu di bumi secara turun⟦ ⟧temurun."
+    },
+    {
+     "k": "43:82",
+     "official": "Maha⟦ S⟧uci Tuhan pemilik langit dan…",
+     "other": "Maha⟦s⟧uci Tuhan pemilik langit dan…"
+    },
+    {
+     "k": "43:84",
+     "official": "…h) di bumi. Dialah Yang Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "…h) di bumi. Dialah Yang Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "43:85",
+     "official": "Maha⟦ B⟧erkah (Allah) yang memiliki …",
+     "other": "Maha⟦b⟧erkah (Allah) yang memiliki …"
+    },
+    {
+     "k": "44:3",
+     "official": "Sesungguhnya Kami (mulai⟦)⟧ menurunkannya pada malam ya…",
+     "other": "Sesungguhnya Kami (mulai⟦⟧ menurunkannya pada malam ya…"
+    },
+    {
+     "k": "44:37",
+     "official": "…nya mereka adalah para pendu⟦rhak⟧a.",
+     "other": "…nya mereka adalah para pendu⟦st⟧a."
+    },
+    {
+     "k": "44:42",
+     "official": "…esungguhnya Dialah Yang Maha⟦ P⟧erkasa lagi Maha Penyayang.",
+     "other": "…esungguhnya Dialah Yang Maha⟦p⟧erkasa lagi Maha Penyayang."
+    },
+    {
+     "k": "45:2",
+     "official": "…erasal) dari Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…erasal) dari Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "45:37",
+     "official": "…t dan bumi. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…t dan bumi. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "46:1",
+     "official": "Ḥā⟦⟧Mīm.",
+     "other": "Ḥā⟦ ⟧Mīm."
+    },
+    {
+     "k": "46:2",
+     "official": "…erasal) dari Allah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…erasal) dari Allah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "46:3",
+     "official": "…ali dengan hak dan dalam wak⟦⟧yang ditentukan. Namun demik…",
+     "other": "…ali dengan hak dan dalam wak⟦tu ⟧yang ditentukan. Namun demik…"
+    },
+    {
+     "k": "46:10",
+     "official": "… Al-Qur’an lalu dia beriman,⟦⟧sedangkan kamu menyombongkan…",
+     "other": "… Al-Qur’an lalu dia beriman,⟦ ⟧sedangkan kamu menyombongkan…"
+    },
+    {
+     "k": "46:33",
+     "official": "…ikian. Sesungguhnya Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ikian. Sesungguhnya Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "47:25",
+     "official": "… orang-orang yang berbalik (⟦pada kekufu⟧ran) setelah petunjuk itu je…",
+     "other": "… orang-orang yang berbalik (⟦kepada kekafi⟧ran) setelah petunjuk itu je…"
+    },
+    {
+     "k": "47:31",
+     "official": "⟦. ⟧Sungguh, Kami benar-benar ak…",
+     "other": "⟦⟧Sungguh, Kami benar-benar ak…"
+    },
+    {
+     "k": "47:38",
+     "official": "… sendiri. Allahlah Yang Maha⟦ K⟧aya dan kamulah yang fakir. …",
+     "other": "… sendiri. Allahlah Yang Maha⟦k⟧aya dan kamulah yang fakir. …"
+    },
+    {
+     "k": "48:4",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "48:7",
+     "official": "… langit dan bumi. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "… langit dan bumi. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "48:11",
+     "official": "…t bagimu? Bahkan, Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…t bagimu? Bahkan, Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "48:13",
+     "official": "…kepada Allah dan Rasul-Nya, ⟦⟧sesungguhnya Kami telah meny…",
+     "other": "…kepada Allah dan Rasul-Nya, ⟦maka ⟧sesungguhnya Kami telah meny…"
+    },
+    {
+     "k": "48:19",
+     "official": "…pat mereka ambil. Allah Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…pat mereka ambil. Allah Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "48:20",
+     "official": "…ampasan perang) ini untukmu.⟦[⟧ Dia menahan tangan (mencega…",
+     "other": "…ampasan perang) ini untukmu.⟦⟧ Dia menahan tangan (mencega…"
+    },
+    {
+     "k": "48:21",
+     "official": "…lah menguasainya. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…lah menguasainya. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "49:7",
+     "official": "…i, Allah menjadikanmu cinta ⟦pada keimanan dan menjadikan (iman) itu indah dalam hatimu serta menjadikanmu benci pada kekufu⟧ran, kefasikan, dan kemaksia…",
+     "other": "…i, Allah menjadikanmu cinta ⟦kepada keimanan dan menjadikan (iman) itu indah dalam hatimu serta menjadikanmu benci kepada kekafi⟧ran, kefasikan, dan kemaksia…"
+    },
+    {
+     "k": "49:8",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ Bijaksana⟧",
+     "other": "…ah Maha Mengetahui lagi Maha⟦bijaksana.⟧"
+    },
+    {
+     "k": "49:13",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ T⟧eliti.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦t⟧eliti."
+    },
+    {
+     "k": "50:19",
+     "official": "… itu) datanglah sakratulmaut⟦⟧dengan sebenar-benarnya. Itu…",
+     "other": "… itu) datanglah sakratulmaut⟦ ⟧dengan sebenar-benarnya. Itu…"
+    },
+    {
+     "k": "51:30",
+     "official": "…esungguhnya Dialah Yang Maha⟦ B⟧ijaksana lagi Maha Mengetahu…",
+     "other": "…esungguhnya Dialah Yang Maha⟦b⟧ijaksana lagi Maha Mengetahu…"
+    },
+    {
+     "k": "51:37",
+     "official": "…n suatu tanda (kebesaran-Nya⟦⟧ di (negeri) itu bagi orang-…",
+     "other": "…n suatu tanda (kebesaran-Nya⟦)⟧ di (negeri) itu bagi orang-…"
+    },
+    {
+     "k": "52:28",
+     "official": "…uhnya hanya Dialah Yang Maha⟦ L⟧uas kebajikan-Nya lagi Maha …",
+     "other": "…uhnya hanya Dialah Yang Maha⟦l⟧uas kebajikan-Nya lagi Maha …"
+    },
+    {
+     "k": "52:43",
+     "official": "…yai tuhan selain Allah? Maha⟦ S⟧uci Allah dari apa yang mere…",
+     "other": "…yai tuhan selain Allah? Maha⟦s⟧uci Allah dari apa yang mere…"
+    },
+    {
+     "k": "53:25",
+     "official": "⟦(⟧Tidak!) Milik Allahlah kehid…",
+     "other": "⟦⟧Tidak!) Milik Allahlah kehid…"
+    },
+    {
+     "k": "53:32",
+     "official": "…l. Sesungguhnya Tuhanmu Maha⟦ L⟧uas ampunan-Nya. Dia lebih m…",
+     "other": "…l. Sesungguhnya Tuhanmu Maha⟦l⟧uas ampunan-Nya. Dia lebih m…"
+    },
+    {
+     "k": "53:49",
+     "official": "…ng memiliki) bintang Syi‘ra,⟦⟧",
+     "other": "…ng memiliki) bintang Syi‘ra,⟦704])⟧"
+    },
+    {
+     "k": "53:54",
+     "official": "lalu Dia menimbuninya⟦⟧dengan apa yang menimpanya.",
+     "other": "lalu Dia menimbuninya⟦ ⟧dengan apa yang menimpanya."
+    },
+    {
+     "k": "53:60",
+     "official": "Kamu men⟦t⟧ertawakan dan tidak menangis…",
+     "other": "Kamu men⟦⟧ertawakan dan tidak menangis…"
+    },
+    {
+     "k": "54:42",
+     "official": "…engan azab (Tuhan) Yang Maha⟦ Perkasa lagi Maha K⟧uasa.",
+     "other": "…engan azab (Tuhan) Yang Maha⟦perkasa lagi Mahak⟧uasa."
+    },
+    {
+     "k": "54:53",
+     "official": "…(semuanya) tertulis (di Lauh⟦ulm⟧ahfuz).",
+     "other": "…(semuanya) tertulis (di Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "54:55",
+     "official": "…angi di sisi Tuhan Yang Maha⟦ K⟧uasa.",
+     "other": "…angi di sisi Tuhan Yang Maha⟦k⟧uasa."
+    },
+    {
+     "k": "55:18",
+     "official": "⟦.⟧Maka, nikmat Tuhanmu manakah…",
+     "other": "⟦⟧Maka, nikmat Tuhanmu manakah…"
+    },
+    {
+     "k": "55:39",
+     "official": "…idak ditanya tentang dosanya⟦⟧",
+     "other": "…idak ditanya tentang dosanya⟦.⟧"
+    },
+    {
+     "k": "55:78",
+     "official": "Maha⟦ B⟧erkah nama Tuhanmu Pemilik k…",
+     "other": "Maha⟦b⟧erkah nama Tuhanmu Pemilik k…"
+    },
+    {
+     "k": "56:38",
+     "official": "(diperuntukkan)⟦⟧bagi golongan kanan,",
+     "other": "(diperuntukkan)⟦ ⟧bagi golongan kanan,"
+    },
+    {
+     "k": "56:45",
+     "official": "…ungguhnya mereka sebelum itu⟦⟧hidup bermewah-mewah.",
+     "other": "…ungguhnya mereka sebelum itu⟦ ⟧hidup bermewah-mewah."
+    },
+    {
+     "k": "56:47",
+     "official": "…i tanah dan tulang-belulang,⟦⟧apakah kami benar-benar akan…",
+     "other": "…i tanah dan tulang-belulang,⟦ ⟧apakah kami benar-benar akan…"
+    },
+    {
+     "k": "56:74",
+     "official": "…ebut) nama Tuhanmu Yang Maha⟦ A⟧gung.",
+     "other": "…ebut) nama Tuhanmu Yang Maha⟦a⟧gung."
+    },
+    {
+     "k": "56:96",
+     "official": "…ebut) nama Tuhanmu Yang Maha⟦ A⟧gung.",
+     "other": "…ebut) nama Tuhanmu Yang Maha⟦a⟧gung."
+    },
+    {
+     "k": "57:1",
+     "official": "…pada Allah. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…pada Allah. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "57:2",
+     "official": "…pkan dan mematikan. Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…pkan dan mematikan. Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "57:3",
+     "official": "Dialah Yang Maha⟦ Awal, Maha Akhir, Maha Zahir, dan Maha B⟧atin. Dia Maha Mengetahui se…",
+     "other": "Dialah Yang Maha⟦awal, Mahaakhir, Mahazahir, dan Mahab⟧atin. Dia Maha Mengetahui se…"
+    },
+    {
+     "k": "57:5",
+     "official": "…h segala urusan dikembalikan⟦⟧",
+     "other": "…h segala urusan dikembalikan⟦.⟧"
+    },
+    {
+     "k": "57:10",
+     "official": "…ka masing-masing. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…ka masing-masing. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "57:22",
+     "official": "…h tertulis dalam Kitab (Lauh⟦ulm⟧ahfuz) sebelum Kami mewujudk…",
+     "other": "…h tertulis dalam Kitab (Lauh⟦ M⟧ahfuz) sebelum Kami mewujudk…"
+    },
+    {
+     "k": "57:24",
+     "official": "…hnya Allah, Dialah Yang Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…hnya Allah, Dialah Yang Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "57:25",
+     "official": "…nya. Sesungguhnya Allah Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "…nya. Sesungguhnya Allah Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "58:3",
+     "official": "…g telah mereka ucapkan wajib⟦memerdekakan seorang budak sebelum kedua suami istri itu berhubungan badan. Demikianlah yang diajarkan kepadamu. Allah Maha T⟧eliti terhadap apa yang kamu…",
+     "other": "…g telah mereka ucapkan wajib⟦ memerdekakan seorang budak sebelum kedua suami istri itu berhubungan badan. Demikianlah yang diajarkan kepadamu. Allah Mahat⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "58:11",
+     "official": "…beberapa derajat. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…beberapa derajat. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "58:13",
+     "official": "…ah dan Rasul-Nya. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…ah dan Rasul-Nya. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "58:21",
+     "official": "…ng.” Sesungguhnya Allah Maha⟦ Kuat lagi Maha P⟧erkasa.",
+     "other": "…ng.” Sesungguhnya Allah Maha⟦kuat lagi Mahap⟧erkasa."
+    },
+    {
+     "k": "59:1",
+     "official": "…pada Allah. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…pada Allah. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "59:6",
+     "official": "…ng Dia kehendaki. Allah Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "…ng Dia kehendaki. Allah Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "59:18",
+     "official": "…lah. Sesungguhnya Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…lah. Sesungguhnya Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "59:23",
+     "official": "…elain Dia. Dia (adalah) Maha⟦ Raja, Yang Maha Suci, Yang Maha Damai, Yang Maha Mengaruniakan keamanan, Maha Mengawasi, Yang Maha Perkasa, Yang Maha Kuasa, dan Yang Memiliki segala keagungan. Maha S⟧uci Allah dari apa yang mere…",
+     "other": "…elain Dia. Dia (adalah) Maha⟦raja, Yang Mahasuci, Yang Mahadamai, Yang Maha Mengaruniakan keamanan, Maha Mengawasi, Yang Mahaperkasa, Yang Mahakuasa, dan Yang Memiliki segala keagungan. Mahas⟧uci Allah dari apa yang mere…"
+    },
+    {
+     "k": "59:24",
+     "official": "…kepada-Nya. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…kepada-Nya. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "60:5",
+     "official": "…esungguhnya Engkau Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.”",
+     "other": "…esungguhnya Engkau Yang Maha⟦perkasa lagi Mahab⟧ijaksana.”"
+    },
+    {
+     "k": "60:6",
+     "official": "…hnya Allah, Dialah Yang Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…hnya Allah, Dialah Yang Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "60:7",
+     "official": "…di antara mereka. Allah Maha⟦ K⟧uasa dan Allah Maha Pengampu…",
+     "other": "…di antara mereka. Allah Maha⟦k⟧uasa dan Allah Maha Pengampu…"
+    },
+    {
+     "k": "60:10",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "61:1",
+     "official": "…pada Allah. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…pada Allah. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "62:1",
+     "official": "…asbih kepada Allah Yang Maha⟦ Raja, Maha Suci, Maha Perkasa, lagi Maha B⟧ijaksana.",
+     "other": "…asbih kepada Allah Yang Maha⟦raja, Mahasuci, Mahaperkasa, lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "62:2",
+     "official": "…tab (Al-Qur’an) dan Hikmah (⟦s⟧unah), meskipun sebelumnya m…",
+     "other": "…tab (Al-Qur’an) dan Hikmah (⟦S⟧unah), meskipun sebelumnya m…"
+    },
+    {
+     "k": "62:3",
+     "official": "…sul mereka. Dialah Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…sul mereka. Dialah Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "63:11",
+     "official": "…nya telah datang. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…nya telah datang. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "64:1",
+     "official": "… segala pujian, dan Dia Maha⟦ K⟧uasa atas segala sesuatu.",
+     "other": "… segala pujian, dan Dia Maha⟦k⟧uasa atas segala sesuatu."
+    },
+    {
+     "k": "64:6",
+     "official": "…erlukan (mereka). Allah Maha⟦ K⟧aya lagi Maha Terpuji.",
+     "other": "…erlukan (mereka). Allah Maha⟦k⟧aya lagi Maha Terpuji."
+    },
+    {
+     "k": "64:8",
+     "official": "…ah Kami turunkan. Allah Maha⟦ T⟧eliti terhadap apa yang kamu…",
+     "other": "…ah Kami turunkan. Allah Maha⟦t⟧eliti terhadap apa yang kamu…"
+    },
+    {
+     "k": "64:18",
+     "official": "…ng nyata. (Dialah) Yang Maha⟦ Perkasa lagi Maha B⟧ijaksana.",
+     "other": "…ng nyata. (Dialah) Yang Maha⟦perkasa lagi Mahab⟧ijaksana."
+    },
+    {
+     "k": "65:12",
+     "official": "… mengetahui bahwa Allah Maha⟦ K⟧uasa atas segala sesuatu dan…",
+     "other": "… mengetahui bahwa Allah Maha⟦k⟧uasa atas segala sesuatu dan…"
+    },
+    {
+     "k": "66:2",
+     "official": "…ia Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ia Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "66:3",
+     "official": "…ng Maha Mengetahui lagi Maha⟦ T⟧eliti.”",
+     "other": "…ng Maha Mengetahui lagi Maha⟦t⟧eliti.”"
+    },
+    {
+     "k": "66:8",
+     "official": "…mi. Sesungguhnya Engkau Maha⟦ K⟧uasa atas segala sesuatu.”",
+     "other": "…mi. Sesungguhnya Engkau Maha⟦k⟧uasa atas segala sesuatu.”"
+    },
+    {
+     "k": "67:1",
+     "official": "Maha⟦ Berkah Zat yang menguasai (segala) kerajaan dan Dia Maha K⟧uasa atas segala sesuatu,",
+     "other": "Maha⟦berkah Zat yang menguasai (segala) kerajaan dan Dia Mahak⟧uasa atas segala sesuatu,"
+    },
+    {
+     "k": "67:2",
+     "official": "…lebih baik amalnya. Dia Maha⟦ P⟧erkasa lagi Maha Pengampun.",
+     "other": "…lebih baik amalnya. Dia Maha⟦p⟧erkasa lagi Maha Pengampun."
+    },
+    {
+     "k": "67:14",
+     "official": "…i, sedangkan Dia (juga) Maha⟦ H⟧alus lagi Maha Mengetahui?",
+     "other": "…i, sedangkan Dia (juga) Maha⟦h⟧alus lagi Maha Mengetahui?"
+    },
+    {
+     "k": "68:29",
+     "official": "Mereka mengucapkan, “Maha⟦ S⟧uci Tuhan kami. Sungguh, kam…",
+     "other": "Mereka mengucapkan, “Maha⟦s⟧uci Tuhan kami. Sungguh, kam…"
+    },
+    {
+     "k": "69:33",
+     "official": "…riman kepada Allah Yang Maha⟦ A⟧gung.",
+     "other": "…riman kepada Allah Yang Maha⟦a⟧gung."
+    },
+    {
+     "k": "69:52",
+     "official": "…ebut) nama Tuhanmu Yang Maha⟦ A⟧gung.",
+     "other": "…ebut) nama Tuhanmu Yang Maha⟦a⟧gung."
+    },
+    {
+     "k": "70:40",
+     "official": "…guhnya Kami benar-benar Maha⟦ K⟧uasa",
+     "other": "…guhnya Kami benar-benar Maha⟦k⟧uasa"
+    },
+    {
+     "k": "72:2",
+     "official": "yang memberi petunjuk ⟦⟧pada kebenaran, sehingga kam…",
+     "other": "yang memberi petunjuk ⟦ke⟧pada kebenaran, sehingga kam…"
+    },
+    {
+     "k": "72:3",
+     "official": "Sesungguhnya Maha⟦ T⟧inggi keagungan Tuhan kami. …",
+     "other": "Sesungguhnya Maha⟦t⟧inggi keagungan Tuhan kami. …"
+    },
+    {
+     "k": "74:12",
+     "official": "Aku beri dia kekayaan yang ⟦ber⟧limpah,",
+     "other": "Aku beri dia kekayaan yang ⟦me⟧limpah,"
+    },
+    {
+     "k": "76:30",
+     "official": "…ah Maha Mengetahui lagi Maha⟦ B⟧ijaksana.",
+     "other": "…ah Maha Mengetahui lagi Maha⟦b⟧ijaksana."
+    },
+    {
+     "k": "77:12",
+     "official": "…caya dikatakan kepada mereka⟦,)⟧ “Sampai hari apakah ditangg…",
+     "other": "…caya dikatakan kepada mereka⟦),⟧ “Sampai hari apakah ditangg…"
+    },
+    {
+     "k": "77:29",
+     "official": "…kan kepada orang-orang kafir⟦,)⟧ “Pergilah menuju apa (nerak…",
+     "other": "…kan kepada orang-orang kafir⟦),⟧ “Pergilah menuju apa (nerak…"
+    },
+    {
+     "k": "82:6",
+     "official": "…) terhadap Tuhanmu Yang Maha⟦ M⟧ulia,",
+     "other": "…) terhadap Tuhanmu Yang Maha⟦m⟧ulia,"
+    },
+    {
+     "k": "83:34",
+     "official": "…ang yang berimanlah yang men⟦t⟧ertawakan orang-orang kafir.",
+     "other": "…ang yang berimanlah yang men⟦⟧ertawakan orang-orang kafir."
+    },
+    {
+     "k": "84:25",
+     "official": "⟦K⟧ecuali orang-orang yang beri…",
+     "other": "⟦k⟧ecuali orang-orang yang beri…"
+    },
+    {
+     "k": "85:8",
+     "official": "…riman kepada Allah Yang Maha⟦ P⟧erkasa lagi Maha Terpuji,",
+     "other": "…riman kepada Allah Yang Maha⟦p⟧erkasa lagi Maha Terpuji,"
+    },
+    {
+     "k": "85:15",
+     "official": "Pemilik ʻArasy lagi Maha⟦ M⟧ulia,",
+     "other": "Pemilik ʻArasy lagi Maha⟦m⟧ulia,"
+    },
+    {
+     "k": "85:16",
+     "official": "Maha⟦ K⟧uasa berbuat apa saja yang D…",
+     "other": "Maha⟦k⟧uasa berbuat apa saja yang D…"
+    },
+    {
+     "k": "85:22",
+     "official": "… (tempat) yang terjaga (Lauh⟦ulm⟧ahfuz).",
+     "other": "… (tempat) yang terjaga (Lauh⟦ M⟧ahfuz)."
+    },
+    {
+     "k": "87:1",
+     "official": "…anlah nama Tuhanmu Yang Maha⟦ T⟧inggi,",
+     "other": "…anlah nama Tuhanmu Yang Maha⟦t⟧inggi,"
+    },
+    {
+     "k": "92:20",
+     "official": "… keridaan Tuhannya Yang Maha⟦ T⟧inggi.",
+     "other": "… keridaan Tuhannya Yang Maha⟦t⟧inggi."
+    },
+    {
+     "k": "96:3",
+     "official": "…acalah! Tuhanmulah Yang Maha⟦ M⟧ulia,",
+     "other": "…acalah! Tuhanmulah Yang Maha⟦m⟧ulia,"
+    },
+    {
+     "k": "100:11",
+     "official": "…da hari itu benar-benar Maha⟦ T⟧eliti terhadap (keadaan) mer…",
+     "other": "…da hari itu benar-benar Maha⟦t⟧eliti terhadap (keadaan) mer…"
+    }
+   ]
+  },
+  {
+   "field": "Teks Arab",
+   "same": 6224,
+   "mirrorsAgreeOfficialDiff": [
+    {
+     "k": "11:19",
+     "official": "… وَهُمْ بِالْاٰخِرَةِ هُمْ ك⟦ٰف⟧ِرُوْنَ",
+     "other": "… وَهُمْ بِالْاٰخِرَةِ هُمْ ك⟦فٰ⟧ِرُوْنَ"
+    },
+    {
+     "k": "28:20",
+     "official": "وَجَاۤءَ رَجُلٌ مِّنْ اَقْصَ⟦ا⟧ الْمَدِيْنَةِ يَسْعٰىۖ قَال…",
+     "other": "وَجَاۤءَ رَجُلٌ مِّنْ اَقْصَ⟦ى⟧ الْمَدِيْنَةِ يَسْعٰىۖ قَال…"
+    }
+   ],
+   "allDiff": [],
+   "onlyEquranDiff": [],
+   "onlyMyquranDiff": [
+    {
+     "k": "8:48",
+     "official": "…بَيْهِ وَقَالَ اِنِّيْ بَرِي⟦ْۤ⟧ءٌ مِّنْكُمْ اِنِّيْٓ اَرٰى …",
+     "other": "…بَيْهِ وَقَالَ اِنِّيْ بَرِي⟦ْۤ⟧ءٌ مِّنْكُمْ اِنِّيْٓ اَرٰى …"
+    },
+    {
+     "k": "12:31",
+     "official": "…وَاَعْتَدَتْ لَهُنَّ مُتَّكَ⟦⟧اً وَّاٰتَتْ كُلَّ وَاحِدَةٍ…",
+     "other": "…وَاَعْتَدَتْ لَهُنَّ مُتَّكَ⟦ـ⟧اً وَّاٰتَتْ كُلَّ وَاحِدَةٍ…"
+    },
+    {
+     "k": "17:86",
+     "official": "…ْنَا لَنَذْهَبَنَّ بِالَّذِي⟦ْٓ اَوْحَيْنَآ اِلَيْكَ ثُمَّ لَا تَجِدُ لَكَ بِهٖ عَلَيْنَا وَكِيْلًاۙ⟧",
+     "other": "…ْنَا لَنَذْهَبَنَّ بِالَّذِي⟦ْٓ اَوْحَيْنَآ اِلَيْكَ ثُمَّ لَا تَجِدُ لَكَ بِهٖ عَلَيْنَا وَكِيْلًاۙ؉؉⟧"
+    },
+    {
+     "k": "18:74",
+     "official": "…اَقَتَلْتَ نَفْسًا زَكِيَّةً⟦ ⟧ۢبِغَيْرِ نَفْسٍۗ لَقَدْ جِئ…",
+     "other": "…اَقَتَلْتَ نَفْسًا زَكِيَّةً⟦؈⟧ۢبِغَيْرِ نَفْسٍۗ لَقَدْ جِئ…"
+    },
+    {
+     "k": "19:30",
+     "official": "…اِنِّيْ عَبْدُ اللّٰهِ ۗاٰتٰ⟦ى⟧نِيَ الْكِتٰبَ وَجَعَلَنِيْ …",
+     "other": "…اِنِّيْ عَبْدُ اللّٰهِ ۗاٰتٰ⟦⟧نِيَ الْكِتٰبَ وَجَعَلَنِيْ …"
+    },
+    {
+     "k": "27:12",
+     "official": "… اِلٰى فِرْعَوْنَ وَقَوْمِهٖ⟦ۗ⟧ اِنَّهُمْ كَانُوْا قَوْمًا …",
+     "other": "… اِلٰى فِرْعَوْنَ وَقَوْمِهٖ⟦ۚ⟧ اِنَّهُمْ كَانُوْا قَوْمًا …"
+    },
+    {
+     "k": "30:1",
+     "official": "الۤم⟦ّۤ⟧ ۚ",
+     "other": "الۤم⟦ّۤ⟧ ۚ"
+    },
+    {
+     "k": "35:40",
+     "official": "قُلْ اَرَ⟦ء⟧َيْتُمْ شُرَكَاۤءَكُمُ الَّذ…",
+     "other": "قُلْ اَرَ⟦ا⟧َيْتُمْ شُرَكَاۤءَكُمُ الَّذ…"
+    },
+    {
+     "k": "41:40",
+     "official": "…ْقٰى فِى النَّارِ خَيْرٌ اَم⟦ْ م⟧َّنْ يَّأْتِيْٓ اٰمِنًا يَّو…",
+     "other": "…ْقٰى فِى النَّارِ خَيْرٌ اَم⟦⟧َّنْ يَّأْتِيْٓ اٰمِنًا يَّو…"
+    },
+    {
+     "k": "101:6",
+     "official": "…َمَّا مَنْ ثَقُلَتْ مَوَازِي⟦ْ⟧نُهٗۙ",
+     "other": "…َمَّا مَنْ ثَقُلَتْ مَوَازِي⟦⟧نُهٗۙ"
+    }
+   ]
+  },
+  {
+   "field": "Transliterasi Latin",
+   "same": 6137,
+   "mirrorsAgreeOfficialDiff": [
+    {
+     "k": "2:142",
+     "official": "Say⟦a⟧qūlus-sufahā'u minan-nāsi mā…",
+     "other": "Say⟦ā⟧qūlus-sufahā'u minan-nāsi mā…"
+    },
+    {
+     "k": "2:150",
+     "official": "… falā takhsyauhum wakhsyaunī⟦⟧ wa li'utimma ni‘matī ‘alaik…",
+     "other": "… falā takhsyauhum wakhsyaunī⟦,⟧ wa li'utimma ni‘matī ‘alaik…"
+    },
+    {
+     "k": "2:219",
+     "official": "…r(i), qul fīhimā iṡmun kabīr⟦u⟧w wa manāfi‘u lin nās(i), wa…",
+     "other": "…r(i), qul fīhimā iṡmun kabīr⟦⟧w wa manāfi‘u lin nās(i), wa…"
+    },
+    {
+     "k": "2:257",
+     "official": "…auliyā'uhumuṭ-ṭāgūtu yukhrij⟦ūna⟧hum minan-nūri ilaẓ-ẓulumāt(…",
+     "other": "…auliyā'uhumuṭ-ṭāgūtu yukhrij⟦u⟧hum minan-nūri ilaẓ-ẓulumāt(…"
+    },
+    {
+     "k": "2:273",
+     "official": "…ā yastaṭī‘ūna ḍarban fil-arḍ⟦(i),⟧ yaḥsabuhumul-jāhilu agniyā'…",
+     "other": "…ā yastaṭī‘ūna ḍarban fil-arḍ⟦i⟧ yaḥsabuhumul-jāhilu agniyā'…"
+    },
+    {
+     "k": "2:283",
+     "official": "… wa lam tajidū kātiban fa ri⟦h⟧ānum maqbūḍah(tun), fa'in am…",
+     "other": "… wa lam tajidū kātiban fa ri⟦ḥ⟧ānum maqbūḍah(tun), fa'in am…"
+    },
+    {
+     "k": "3:147",
+     "official": "Wa mā kāna qaul⟦a⟧hum illā an qālū rabbanagfir…",
+     "other": "Wa mā kāna qaul⟦u⟧hum illā an qālū rabbanagfir…"
+    },
+    {
+     "k": "4:83",
+     "official": "…haufi ażā‘ū bih(ī), wa lau r⟦a⟧ddūhu ilar-rasūli wa ilā uli…",
+     "other": "…haufi ażā‘ū bih(ī), wa lau r⟦u⟧ddūhu ilar-rasūli wa ilā uli…"
+    },
+    {
+     "k": "4:91",
+     "official": "Satajidūna ⟦ā⟧kharīna yurīdūna ay ya'manūk…",
+     "other": "Satajidūna ⟦a⟧kharīna yurīdūna ay ya'manūk…"
+    },
+    {
+     "k": "4:92",
+     "official": "… qatala mu'minan khaṭa'an fa⟦taḥrīru raqabatim mu'minatiw wa diyatum musallamatun ilā ahlihī illā ay yaṣṣaddaqū, fa in kāna min qaumin ‘aduwwil lakum wa huwa mu'minun fataḥrīru raqabatim mu'minah(tin), wa in kāna min qaumim bainakum wa bainahum mīṡāqun fadiyatum musallamatun ilā ahlihī wa taḥrīru raqabatim mu'minah(tin), famal lam yajid faṣiyāmu syahraini mutatābi‘ain(i),⟧ taubatam minallāh(i), wa kā…",
+     "other": "… qatala mu'minan khaṭa'an fa⟦ taḥrīru raqabatim mu'minatiw wa diyatum musallamatun ilā ahlihī illā ay yaṣṣaddaqū, fa in kāna min qaumim bainakum wa bainahum mīṡāqun fa diyatum musallamatun ilā ahlihī wa taḥrīru raqabatim mu'minah(tin), famal lam yajid fa ṣiyāmu syahraini mutatābi‘aini⟧ taubatam minallāh(i), wa kā…"
+    },
+    {
+     "k": "5:47",
+     "official": "…zalallāhu fa ulā'ika humul-f⟦ā⟧siqūn(a).",
+     "other": "…zalallāhu fa ulā'ika humul-f⟦a⟧siqūn(a)."
+    },
+    {
+     "k": "5:93",
+     "official": "…a āmanū wa ‘amiluṣ-ṣāliḥāti ⟦junāḥun fīmā ṭa‘imū iżāmattaqaw wa āmanū wa ‘amiluṣ-ṣāliḥāti ⟧ṡummattaqau wa āmanū ṡummatt…",
+     "other": "…a āmanū wa ‘amiluṣ-ṣāliḥāti ⟦⟧ṡummattaqau wa āmanū ṡummatt…"
+    },
+    {
+     "k": "6:19",
+     "official": "…baru syahādah(tan), qulillāh⟦(u), syahīdum bainī wa bainakum, wa ūḥiya ilayya hāżal-qur'ānu li'unżirakum bihī wa mam⟧ balag(a), a'innakum latasyh…",
+     "other": "…baru syahādah(tan), qulillāh⟦u syahīdum bainī wa bainakum, wa ūḥiya ilayya hāżal-qur'ānu li'unżirakum bihī wa man⟧ balag(a), a'innakum latasyh…"
+    },
+    {
+     "k": "6:107",
+     "official": "…hu mā asyrakū, wa mā ja‘alnā⟦ka⟧ ‘alaihim ḥafīẓā(n), wa mā a…",
+     "other": "…hu mā asyrakū, wa mā ja‘alnā⟦⟧ ‘alaihim ḥafīẓā(n), wa mā a…"
+    },
+    {
+     "k": "7:42",
+     "official": "…ukallifu nafsan illā wus‘ahā⟦⟧ ulā'ika aṣḥābul-jannah(ti),…",
+     "other": "…ukallifu nafsan illā wus‘ahā⟦,⟧ ulā'ika aṣḥābul-jannah(ti),…"
+    },
+    {
+     "k": "7:131",
+     "official": "…mul-ḥasanatu qālū lanā hāżih⟦(ī)⟧, wa in tuṣibhum sayyi'atuy …",
+     "other": "…mul-ḥasanatu qālū lanā hāżih⟦ī⟧, wa in tuṣibhum sayyi'atuy …"
+    },
+    {
+     "k": "7:176",
+     "official": "…mil ‘alaihi yalhaṡ au tatruk⟦⟧hu yalhaṡ, żālika maṡalul-qa…",
+     "other": "…mil ‘alaihi yalhaṡ au tatruk⟦ū⟧hu yalhaṡ, żālika maṡalul-qa…"
+    },
+    {
+     "k": "8:74",
+     "official": "…inūna ḥaqqā(n), lahum magfir⟦a⟧tuw wa rizqun karīm(un).",
+     "other": "…inūna ḥaqqā(n), lahum magfir⟦⟧tuw wa rizqun karīm(un)."
+    },
+    {
+     "k": "9:69",
+     "official": "…fid-dun-yā wal-ākhirah(ti), ⟦wa ⟧ulā'ika humul-khāsirūn(a).",
+     "other": "…fid-dun-yā wal-ākhirah(ti), ⟦⟧ulā'ika humul-khāsirūn(a)."
+    },
+    {
+     "k": "9:126",
+     "official": "…anūna fī kulli ‘āmim marrata⟦n au marrata⟧ini ṡumma lā yatūbūna wa lā …",
+     "other": "…anūna fī kulli ‘āmim marrata⟦⟧ini ṡumma lā yatūbūna wa lā …"
+    },
+    {
+     "k": "12:69",
+     "official": "…wā ilaihi akhāhu qāla innī a⟦na a⟧khūka falā tabta'is bimā kān…",
+     "other": "…wā ilaihi akhāhu qāla innī a⟦⟧khūka falā tabta'is bimā kān…"
+    },
+    {
+     "k": "12:70",
+     "official": "…ā jahhazahum bijahāzihim ja‘⟦a⟧las-siqāyata fī raḥli akhīhi…",
+     "other": "…ā jahhazahum bijahāzihim ja‘⟦⟧las-siqāyata fī raḥli akhīhi…"
+    },
+    {
+     "k": "12:73",
+     "official": "…allāhi laqad ‘alimtum mā ji'⟦⟧nā linufsida fil-arḍi wa mā …",
+     "other": "…allāhi laqad ‘alimtum mā ji'⟦ta⟧nā linufsida fil-arḍi wa mā …"
+    },
+    {
+     "k": "12:90",
+     "official": "…lāhu ‘alainā, innahū may yat⟦ta⟧qi wa yaṣbir fa innallāha lā…",
+     "other": "…lāhu ‘alainā, innahū may yat⟦aq⟧qi wa yaṣbir fa innallāha lā…"
+    },
+    {
+     "k": "12:92",
+     "official": "…taṡrība ‘alaikumul-yaum(a), ⟦⟧yagfirullāhu lakum, wa huwa …",
+     "other": "…taṡrība ‘alaikumul-yaum(a), ⟦wa ⟧yagfirullāhu lakum, wa huwa …"
+    },
+    {
+     "k": "12:96",
+     "official": "…ā'al-basyīru alqāhu ‘alā waj⟦⟧hihī fartadda baṣīrā(n), qāl…",
+     "other": "…ā'al-basyīru alqāhu ‘alā waj⟦i⟧hihī fartadda baṣīrā(n), qāl…"
+    },
+    {
+     "k": "12:105",
+     "official": "…na ‘alaihā wa hum ‘anhā mu‘r⟦i⟧ḍūn(a).",
+     "other": "…na ‘alaihā wa hum ‘anhā mu‘r⟦⟧ḍūn(a)."
+    },
+    {
+     "k": "13:13",
+     "official": "…bihā may yasyā'u wa hum yujā⟦⟧dilūna fillāh(i), wa huwa sy…",
+     "other": "…bihā may yasyā'u wa hum yujā⟦li⟧dilūna fillāh(i), wa huwa sy…"
+    },
+    {
+     "k": "14:22",
+     "official": "…talūmūnī wa lūmū anfusakum, ⟦⟧mā ana bimuṣrikhikum wa mā a…",
+     "other": "…talūmūnī wa lūmū anfusakum, ⟦wa ⟧mā ana bimuṣrikhikum wa mā a…"
+    },
+    {
+     "k": "15:91",
+     "official": "Al⟦-⟧lażīna ja‘alul-qur'āna ‘iḍīn…",
+     "other": "Al⟦⟧lażīna ja‘alul-qur'āna ‘iḍīn…"
+    },
+    {
+     "k": "15:96",
+     "official": "Al⟦-⟧lażīna yaj‘alūna ma‘allāhi i…",
+     "other": "Al⟦⟧lażīna yaj‘alūna ma‘allāhi i…"
+    },
+    {
+     "k": "16:28",
+     "official": "Al⟦-⟧lażīna tatawaffāhumul-malā'i…",
+     "other": "Al⟦⟧lażīna tatawaffāhumul-malā'i…"
+    },
+    {
+     "k": "16:32",
+     "official": "Al⟦-lażīna tatawaf⟧fāhumul-malā'ikatu ṭayyibīn(…",
+     "other": "Al⟦lażīna tatawa⟧fāhumul-malā'ikatu ṭayyibīn(…"
+    },
+    {
+     "k": "16:42",
+     "official": "Al⟦-⟧lażīna ṣabarū wa ‘alā rabbih…",
+     "other": "Al⟦⟧lażīna ṣabarū wa ‘alā rabbih…"
+    },
+    {
+     "k": "16:49",
+     "official": "…batiw wal-malā'ikatu wa hum ⟦lā ⟧yastakbirūn(a).",
+     "other": "…batiw wal-malā'ikatu wa hum ⟦⟧yastakbirūn(a)."
+    },
+    {
+     "k": "16:55",
+     "official": "…bimā ātaināhum, fa tamatta‘ū⟦,⟧ fa saufa ta‘lamūn(a).",
+     "other": "…bimā ātaināhum, fa tamatta‘ū⟦⟧ fa saufa ta‘lamūn(a)."
+    },
+    {
+     "k": "16:71",
+     "official": "…t aimānuhum fahum fīhi sawā'⟦(un),⟧ afa bini‘matillāhi yajḥadūn…",
+     "other": "…t aimānuhum fahum fīhi sawā'⟦un⟧ afa bini‘matillāhi yajḥadūn…"
+    },
+    {
+     "k": "16:88",
+     "official": "Al⟦-⟧lażīna kafarū wa ṣaddū ‘an s…",
+     "other": "Al⟦⟧lażīna kafarū wa ṣaddū ‘an s…"
+    },
+    {
+     "k": "16:105",
+     "official": "… yu'minūna bi'āyātillāh(i), ⟦wa ⟧ulā'ika humul-kāżibūn(a).",
+     "other": "… yu'minūna bi'āyātillāh(i), ⟦⟧ulā'ika humul-kāżibūn(a)."
+    },
+    {
+     "k": "17:7",
+     "official": "…asū'ū wujūhakum wa liyadkhul⟦u⟧l-masjida kamā dakhalūhu aww…",
+     "other": "…asū'ū wujūhakum wa liyadkhul⟦a⟧l-masjida kamā dakhalūhu aww…"
+    },
+    {
+     "k": "17:64",
+     "official": "…ailika wa rajilika wa syārik⟦⟧hum fil-amwāli wal-aulādi wa…",
+     "other": "…ailika wa rajilika wa syārik⟦ū⟧hum fil-amwāli wal-aulādi wa…"
+    },
+    {
+     "k": "17:87",
+     "official": "…atam mir rabbik(a), inna faḍ⟦⟧lahū kāna ‘alaika kabīrā(n).",
+     "other": "…atam mir rabbik(a), inna faḍ⟦a⟧lahū kāna ‘alaika kabīrā(n)."
+    },
+    {
+     "k": "18:71",
+     "official": "…żā rakibā fis-safīnati khara⟦q⟧ahā, qāla akharaqtahā litugr…",
+     "other": "…żā rakibā fis-safīnati khara⟦ ⟧ahā, qāla akharaqtahā litugr…"
+    },
+    {
+     "k": "19:19",
+     "official": "…la innamā ana rasūlu rabbik(⟦i⟧), li'ahaba laki gulāman zak…",
+     "other": "…la innamā ana rasūlu rabbik(⟦a⟧), li'ahaba laki gulāman zak…"
+    },
+    {
+     "k": "19:21",
+     "official": "Qāla każālik(⟦i), qāla rabbuki⟧ huwa ‘alayya hayyin(un), wa…",
+     "other": "Qāla każālik(⟦a), qāla rabbuka⟧ huwa ‘alayya hayyin(un), wa…"
+    },
+    {
+     "k": "19:28",
+     "official": "Yā ukhta hārūna ⟦mā ⟧kāna abūkimra'a sau'iw wa mā…",
+     "other": "Yā ukhta hārūna ⟦⟧kāna abūkimra'a sau'iw wa mā…"
+    },
+    {
+     "k": "19:56",
+     "official": "…tābi idrīs(a), innahū kāna ṣ⟦iddī⟧qan nabiyyā(n).",
+     "other": "…tābi idrīs(a), innahū kāna ṣ⟦ādi⟧qan nabiyyā(n)."
+    },
+    {
+     "k": "20:80",
+     "official": "… wa nazzalnā ‘alaikumul-mann⟦a⟧ was-salwā.",
+     "other": "… wa nazzalnā ‘alaikumul-mann⟦ā⟧ was-salwā."
+    },
+    {
+     "k": "20:99",
+     "official": "…quṣṣu ‘alaika min ambā'i mā ⟦qad ⟧sabaq(a), wa qad ātaināka mi…",
+     "other": "…quṣṣu ‘alaika min ambā'i mā ⟦⟧sabaq(a), wa qad ātaināka mi…"
+    },
+    {
+     "k": "21:20",
+     "official": "…sabbiḥūnal-laila wan-nahāra ⟦⟧lā yafturūn(a).",
+     "other": "…sabbiḥūnal-laila wan-nahāra ⟦wa ⟧lā yafturūn(a)."
+    },
+    {
+     "k": "21:29",
+     "official": "… may yaqul minhum innī ilāhu⟦m⟧ min dūnihī fa żālika najzīh…",
+     "other": "… may yaqul minhum innī ilāhu⟦n⟧ min dūnihī fa żālika najzīh…"
+    },
+    {
+     "k": "21:74",
+     "official": "Wa lūṭan ātaināhu ḥu⟦km⟧aw wa ‘ilmaw wa najjaināhu m…",
+     "other": "Wa lūṭan ātaināhu ḥu⟦mk⟧aw wa ‘ilmaw wa najjaināhu m…"
+    },
+    {
+     "k": "21:82",
+     "official": "Wa minasy-syayāṭīn⟦i⟧ may yagūṣūna lahū wa ya‘mal…",
+     "other": "Wa minasy-syayāṭīn⟦a⟧ may yagūṣūna lahū wa ya‘mal…"
+    },
+    {
+     "k": "21:95",
+     "official": "…āmun ‘alā qaryatin ahlaknāhā⟦ a⟧nnahum lā yarji‘ūn(a).",
+     "other": "…āmun ‘alā qaryatin ahlaknāhā⟦, i⟧nnahum lā yarji‘ūn(a)."
+    },
+    {
+     "k": "21:104",
+     "official": "…ā'a kaṭayyis-sijilli lil-kut⟦u⟧b(i), kamā bada'nā awwala kh…",
+     "other": "…ā'a kaṭayyis-sijilli lil-kut⟦i⟧b(i), kamā bada'nā awwala kh…"
+    },
+    {
+     "k": "22:5",
+     "official": "…alil-‘umuri likailā ya‘lama ⟦mim ba‘di⟧ ‘ilmin syai'ā(n), wa taral-…",
+     "other": "…alil-‘umuri likailā ya‘lama ⟦ba‘da⟧ ‘ilmin syai'ā(n), wa taral-…"
+    },
+    {
+     "k": "22:35",
+     "official": "Al⟦-⟧lażīna iżā żukirallāhu wajil…",
+     "other": "Al⟦⟧lażīna iżā żukirallāhu wajil…"
+    },
+    {
+     "k": "22:40",
+     "official": "Al⟦-⟧lażīna ukhrijū min diyārihim…",
+     "other": "Al⟦⟧lażīna ukhrijū min diyārihim…"
+    },
+    {
+     "k": "22:41",
+     "official": "Al⟦-⟧lażīna im makkannāhum fil-ar…",
+     "other": "Al⟦⟧lażīna im makkannāhum fil-ar…"
+    },
+    {
+     "k": "22:73",
+     "official": "…ā ayyuhan-nāsu ḍuriba maṡalu⟦n⟧ fastami‘ū lah(ū), innal-laż…",
+     "other": "…ā ayyuhan-nāsu ḍuriba maṡalu⟦m⟧ fastami‘ū lah(ū), innal-laż…"
+    },
+    {
+     "k": "22:74",
+     "official": "⟦M⟧ā qadarullāha ḥaqqa qadrih(ī…",
+     "other": "⟦Wa m⟧ā qadarullāha ḥaqqa qadrih(ī…"
+    },
+    {
+     "k": "23:41",
+     "official": "…ṣ-ṣaiḥatu bil-ḥaqqi fa ja'al⟦nā⟧hum guṡā'ā(n), fa bu‘dal lil…",
+     "other": "…ṣ-ṣaiḥatu bil-ḥaqqi fa ja'al⟦a⟧hum guṡā'ā(n), fa bu‘dal lil…"
+    },
+    {
+     "k": "23:78",
+     "official": "Wa huwal-lażī ⟦ansya'a lakumus-sam‘a wal-abṣāra wal-af'idah(ta), qalīlam mā tasykur⟧ūn(a).",
+     "other": "Wa huwal-lażī ⟦yuḥyī wa yumītu wa lahukhtilāful-laili wan-nahār(i), afalā ta‘qil⟧ūn(a)."
+    },
+    {
+     "k": "23:79",
+     "official": "⟦Wa huwal-laẓī ẓara'akum fil-arḍi wa ilaihi tuḥsyar⟧ūn(a).",
+     "other": "⟦Bal qālū miṡla mā qālal-awwal⟧ūn(a)."
+    },
+    {
+     "k": "23:80",
+     "official": "⟦Wa huwal-laẓī yuḥyī wa yumītu wa lahukhtilāful-laili wan-nahār(i), afalā taʻqil⟧ūn(a).",
+     "other": "⟦Qālū a'iżā mitnā wa kunnā turābaw wa ‘iẓāman a'innā lamab‘ūṡ⟧ūn(a)."
+    },
+    {
+     "k": "23:81",
+     "official": "⟦Bal qālū miṣla mā qālal-awwalū⟧n(a).",
+     "other": "⟦Laqad wu‘idnā naḥnu wa ābā'unā hāżā min qablu in hāżā illā asāṭīrul-awwalī⟧n(a)."
+    },
+    {
+     "k": "23:113",
+     "official": "Qālū labiṡnā yauman au ba⟦‘⟧ḍa yaumin fas'alil-‘āddīn(a)…",
+     "other": "Qālū labiṡnā yauman au ba⟦⟧ḍa yaumin fas'alil-‘āddīn(a)…"
+    },
+    {
+     "k": "24:31",
+     "official": "…atihinna au ābā'ihinna au ab⟦ā'i bu‘ūlatihinna au abnā'ihinna au abnā'i bu‘ūlatihinna au ikhwānihinna au banī ikhwānihinna au banī akhwātihinna au nisā'ihinna au mā malakat aimānuhunna awit-tābi‘īna gairi ulil-irbati minar-rijāli awiṭ-ṭiflil-lażīna lam yaẓharū ‘alā ‘aurātin-nisā'(i), wa lā yaḍribna bi ⟧arjulihinna liyu‘lama mā yuk…",
+     "other": "…atihinna au ābā'ihinna au ab⟦nā'ihinna au abnā'i bu‘ūlatihinna au ikhwānihinna au banī ikhwānihinna au nisā'ihinna au mā malakat aimānuhunna awit-tābi‘īna gairi ulil-irbati minar-rijāli awiṭ-ṭiflil-lażīna lam yaẓharū ‘alā ‘aurātin-nisā'(i), wa lā yaḍribna bi'⟧arjulihinna liyu‘lama mā yuk…"
+    },
+    {
+     "k": "24:38",
+     "official": "…hu aḥsana mā ‘amilū wa yazīd⟦a⟧hum min faḍlih(ī), wallāhu y…",
+     "other": "…hu aḥsana mā ‘amilū wa yazīd⟦u⟧hum min faḍlih(ī), wallāhu y…"
+    },
+    {
+     "k": "24:45",
+     "official": "…a minhum may yamsyī ‘alā baṭ⟦⟧nih(ī), wa minhum may yamsyī…",
+     "other": "…a minhum may yamsyī ‘alā baṭ⟦i⟧nih(ī), wa minhum may yamsyī…"
+    },
+    {
+     "k": "25:7",
+     "official": "…fil-aswāq(i), lau lā unzila ⟦i⟧laihi malakun fa yakūna ma‘a…",
+     "other": "…fil-aswāq(i), lau lā unzila ⟦‘a⟧laihi malakun fa yakūna ma‘a…"
+    },
+    {
+     "k": "27:35",
+     "official": "…ihim bihadiyyatin fanāẓiratu⟦m⟧ bima yarji‘ul-mursalūn(a).",
+     "other": "…ihim bihadiyyatin fanāẓiratu⟦n⟧ bima yarji‘ul-mursalūn(a)."
+    },
+    {
+     "k": "27:42",
+     "official": "Falammā jā'at qīla ah⟦ā⟧każā ‘arsyuk(i), qālat ka'an…",
+     "other": "Falammā jā'at qīla ah⟦a⟧każā ‘arsyuk(i), qālat ka'an…"
+    },
+    {
+     "k": "31:15",
+     "official": "…tabi‘ sabīla man anāba ilayy⟦⟧(a), ṡumma ilayya marji‘ukum…",
+     "other": "…tabi‘ sabīla man anāba ilayy⟦a⟧(a), ṡumma ilayya marji‘ukum…"
+    },
+    {
+     "k": "34:42",
+     "official": "…ba‘ḍukum liba‘ḍin naf‘aw wa ⟦lā ⟧ḍarrā(n), wa naqūlu lil-lażī…",
+     "other": "…ba‘ḍukum liba‘ḍin naf‘aw wa ⟦⟧ḍarrā(n), wa naqūlu lil-lażī…"
+    },
+    {
+     "k": "37:49",
+     "official": "Ka'annahu⟦nna⟧ baiḍum maknūn(un).",
+     "other": "Ka'annahu⟦m⟧ baiḍum maknūn(un)."
+    },
+    {
+     "k": "40:76",
+     "official": "…fīhā, fabi'sa maṡwal-mutakab⟦⟧birīn(a).",
+     "other": "…fīhā, fabi'sa maṡwal-mutakab⟦ū⟧birīn(a)."
+    },
+    {
+     "k": "40:84",
+     "official": "Falammā ra'au ba'sanā⟦,⟧ qālū āmannā billāhi waḥdahū…",
+     "other": "Falammā ra'au ba'sanā⟦⟧ qālū āmannā billāhi waḥdahū…"
+    },
+    {
+     "k": "42:13",
+     "official": "…żī auḥainā ilaika wa mā waṣṣ⟦ain⟧ā bihī ibrāhīma wa mūsā wa ‘…",
+     "other": "…żī auḥainā ilaika wa mā waṣṣ⟦⟧ā bihī ibrāhīma wa mūsā wa ‘…"
+    },
+    {
+     "k": "45:31",
+     "official": "Wa ammal-lażīna kafarū, ⟦a⟧falam takun āyātī tutlā ‘ala…",
+     "other": "Wa ammal-lażīna kafarū, ⟦⟧falam takun āyātī tutlā ‘ala…"
+    },
+    {
+     "k": "51:55",
+     "official": "Wa żakkir fa innaż-żikr⟦ā⟧ tanfa‘ul-mu'minīn(a).",
+     "other": "Wa żakkir fa innaż-żikr⟦a⟧ tanfa‘ul-mu'minīn(a)."
+    },
+    {
+     "k": "56:95",
+     "official": "Inna hāżā lahuwa⟦ ⟧ḥaqqul-yaqīn(i).",
+     "other": "Inna hāżā lahuwa⟦l-⟧ḥaqqul-yaqīn(i)."
+    },
+    {
+     "k": "60:1",
+     "official": "…usirrūna ilaihim bil-mawadda⟦ti⟧ wa ana a‘lamu bimā akhfaitu…",
+     "other": "…usirrūna ilaihim bil-mawadda⟦h(ti),⟧ wa ana a‘lamu bimā akhfaitu…"
+    },
+    {
+     "k": "76:1",
+     "official": "Hal atā⟦⟧ ‘alal-insāni ḥīnum minad-da…",
+     "other": "Hal atā⟦ka⟧ ‘alal-insāni ḥīnum minad-da…"
+    }
+   ],
+   "allDiff": [],
+   "onlyEquranDiff": [],
+   "onlyMyquranDiff": [
+    {
+     "k": "3:153",
+     "official": "…um, wallāhu khabīrum bimā ta⟦‘mal⟧ūn(a).",
+     "other": "…um, wallāhu khabīrum bimā ta⟦ṣna‘⟧ūn(a)."
+    },
+    {
+     "k": "20:1",
+     "official": "⟦Ṭ⟧āhā.",
+     "other": "⟦°⟧āhā."
+    },
+    {
+     "k": "26:1",
+     "official": "⟦Ṭ⟧ā Sīm Mīm.",
+     "other": "⟦°⟧ā Sīm Mīm."
+    },
+    {
+     "k": "27:1",
+     "official": "⟦Ṭ⟧ā Sīn, tilka āyātul-qur'āni …",
+     "other": "⟦°⟧ā Sīn, tilka āyātul-qur'āni …"
+    },
+    {
+     "k": "28:1",
+     "official": "⟦Ṭ⟧ā Sīm Mīm.",
+     "other": "⟦°⟧ā Sīm Mīm."
+    },
+    {
+     "k": "29:66",
+     "official": "Liyakfurū bimā ātaināhum⟦ wa liyatamatta‘ū⟧, fasaufa ya‘lamūn(a).",
+     "other": "Liyakfurū bimā ātaināhum⟦⟧, fasaufa ya‘lamūn(a)."
+    },
+    {
+     "k": "30:43",
+     "official": "Fa⟦ aqim wajhaka⟧ lid-dīnil-qayyimi min qabli…",
+     "other": "Fa⟦'aqim⟧ lid-dīnil-qayyimi min qabli…"
+    },
+    {
+     "k": "37:65",
+     "official": "⟦Ṭ⟧al‘uhā ka'annahū ru'ūsusy-sy…",
+     "other": "⟦°⟧al‘uhā ka'annahū ru'ūsusy-sy…"
+    },
+    {
+     "k": "40:26",
+     "official": "Wa qāla fir‘aunu ⟦żarūnī ⟧aqtul mūsā walyad‘u rabbah(ū…",
+     "other": "Wa qāla fir‘aunu ⟦⟧aqtul mūsā walyad‘u rabbah(ū…"
+    },
+    {
+     "k": "44:44",
+     "official": "⟦Ṭ⟧a‘āmul-aṡīm(i).",
+     "other": "⟦°⟧a‘āmul-aṡīm(i)."
+    },
+    {
+     "k": "44:47",
+     "official": "Khużūhu fa⟦‘⟧tilūhu ilā sawā'il-jaḥīm(i)…",
+     "other": "Khużūhu fa⟦⟧tilūhu ilā sawā'il-jaḥīm(i)…"
+    },
+    {
+     "k": "47:21",
+     "official": "⟦Ṭ⟧ā‘atuw wa qaulum ma‘rūf(un),…",
+     "other": "⟦°⟧ā‘atuw wa qaulum ma‘rūf(un),…"
+    },
+    {
+     "k": "55:41",
+     "official": "… fa yu'khażu bin-nawāṣī wal-⟦a⟧qdām(i).",
+     "other": "… fa yu'khażu bin-nawāṣī wal-⟦i⟧qdām(i)."
+    },
+    {
+     "k": "59:14",
+     "official": "Lā ⟦y⟧uqātilūnakum jamī‘an illā fī…",
+     "other": "Lā ⟦t⟧uqātilūnakum jamī‘an illā fī…"
+    },
+    {
+     "k": "87:16",
+     "official": "Bal tu'ṡir⟦ū⟧nal-ḥayātad-dun-yā.",
+     "other": "Bal tu'ṡir⟦v⟧nal-ḥayātad-dun-yā."
+    }
+   ]
+  }
+ ],
+ "footnotes": {
+  "total": 763,
+  "markerMismatch": 0,
+  "numbering": 0,
+  "leftover": 0,
+  "loose": [
+   "41:42: catatan 672 ditulis \"(672 …\" di data resmi (seharusnya \"672) …\")"
+  ],
+  "vsMyquran": 118
+ },
+ "toc": {
+  "print": 1134,
+  "digital": 1137,
+  "identical": 1086
+ },
+ "corrections": {
+  "translation": [
+   {
+    "ayat": "37:100",
+    "sebelum": "100. (Ibrahim berdoa,)",
+    "sesudah": "(Ibrahim berdoa,)",
+    "alasan": "Nomor ayat ikut tertulis di awal terjemahan.",
+    "bukti": [
+     "myquran"
+    ]
+   },
+   {
+    "ayat": "7:73",
+    "sebelum": "Kami telah mengutus) kepada",
+    "sesudah": "(Kami telah mengutus) kepada",
+    "alasan": "Kurung buka hilang. Kata dalam kurung menandai tambahan penerjemah.",
+    "bukti": [
+     "myquran",
+     "quran.nu.or.id"
+    ]
+   },
+   {
+    "ayat": "51:37",
+    "sebelum": "tanda (kebesaran-Nya702) di (negeri)",
+    "sesudah": "tanda (kebesaran-Nya)702) di (negeri)",
+    "alasan": "Kurung tutup “tertelan” penanda catatan kaki 702. Kata dalam kurung menandai tambahan penerjemah.",
+    "bukti": [
+     "myquran",
+     "quran.nu.or.id"
+    ]
+   },
+   {
+    "ayat": "5:63",
+    "sebelum": "seburuk- buruk",
+    "sesudah": "seburuk-buruk",
+    "alasan": "Spasi sisa pemenggalan baris. Kata ulang ditulis tanpa spasi, seperti di QS 2:126, 2:206, dan 3:12.",
+    "bukti": [
+     "ejaan"
+    ]
+   },
+   {
+    "ayat": "21:37",
+    "sebelum": "(kekuasaan)- Ku",
+    "sesudah": "(kekuasaan)-Ku",
+    "alasan": "Spasi sisa pemenggalan baris sebelum kata ganti -Ku, yang di ayat lain selalu ditulis rapat (mis. QS 2:186, 15:29, 20:42).",
+    "bukti": [
+     "ejaan"
+    ]
+   },
+   {
+    "ayat": "51:37",
+    "catatan": 702,
+    "sebelum": "bahwayangdimaksudadalahsebuah",
+    "sesudah": "bahwa yang dimaksud adalah sebuah",
+    "alasan": "Spasi antarkata hilang di catatan kaki 702 (sama di semua salinan digital). Kalimat yang sama di awal catatan ini ditulis “yang dimaksud dengan … adalah”.",
+    "bukti": [
+     "ejaan"
+    ]
+   }
+  ],
+  "spaces": [
+   {
+    "k": "46:1",
+    "field": "terjemahan",
+    "before": "Ḥā⟦⟧Mīm.",
+    "after": "Ḥā⟦ ⟧Mīm."
+   },
+   {
+    "k": "46:10",
+    "field": "terjemahan",
+    "before": "… Al-Qur’an lalu dia beriman,⟦⟧sedangkan kamu menyombongkan…",
+    "after": "… Al-Qur’an lalu dia beriman,⟦ ⟧sedangkan kamu menyombongkan…"
+   },
+   {
+    "k": "48:15",
+    "field": "catatan 693",
+    "before": "… akhir tahun keenam Hijriah.⟦⟧Kemudian, pada Muharam tahun…",
+    "after": "… akhir tahun keenam Hijriah.⟦ ⟧Kemudian, pada Muharam tahun…"
+   },
+   {
+    "k": "48:27",
+    "field": "catatan 697",
+    "before": "…ta Makkah dan Masjidilharam.⟦Sebagian mereka menggunduli rambut dan yang lain memendekkannya. Nabi mengatakan bahwa mimpi beliau itu akan terjadi. Kemudian, berita ini tersiar di kalangan kaum muslim, orang-orang munafik, serta orang-orang Yahudi dan Nasrani. Setelah Perjanjian Hudaibiah⟧tercapai dan kaum muslim gag…",
+    "after": "…ta Makkah dan Masjidilharam.⟦ Sebagian mereka menggunduli rambut dan yang lain memendekkannya. Nabi mengatakan bahwa mimpi beliau itu akan terjadi. Kemudian, berita ini tersiar di kalangan kaum muslim, orang-orang munafik, serta orang-orang Yahudi dan Nasrani. Setelah Perjanjian Hudaibiah ⟧tercapai dan kaum muslim gag…"
+   },
+   {
+    "k": "50:19",
+    "field": "terjemahan",
+    "before": "… itu) datanglah sakratulmaut⟦⟧dengan sebenar-benarnya. Itu…",
+    "after": "… itu) datanglah sakratulmaut⟦ ⟧dengan sebenar-benarnya. Itu…"
+   },
+   {
+    "k": "51:7",
+    "field": "catatan 700",
+    "before": "Yang dimaksud dengan żātil⟦ḥubuk(jalan-jalan yang kukuh) adalah garis edar bintang, planet, dan benda-benda angkasa lainnya. Ada pula yang mengartikan żātilḥubuk⟧dengan ‘memiliki ciptaan yan…",
+    "after": "Yang dimaksud dengan żātil⟦ ḥubuk (jalan-jalan yang kukuh) adalah garis edar bintang, planet, dan benda-benda angkasa lainnya. Ada pula yang mengartikan żātil ḥubuk ⟧dengan ‘memiliki ciptaan yan…"
+   },
+   {
+    "k": "53:54",
+    "field": "terjemahan",
+    "before": "lalu Dia menimbuninya⟦⟧dengan apa yang menimpanya.",
+    "after": "lalu Dia menimbuninya⟦ ⟧dengan apa yang menimpanya."
+   },
+   {
+    "k": "56:38",
+    "field": "terjemahan",
+    "before": "(diperuntukkan)⟦⟧bagi golongan kanan,",
+    "after": "(diperuntukkan)⟦ ⟧bagi golongan kanan,"
+   },
+   {
+    "k": "56:45",
+    "field": "terjemahan",
+    "before": "…ungguhnya mereka sebelum itu⟦⟧hidup bermewah-mewah.",
+    "after": "…ungguhnya mereka sebelum itu⟦ ⟧hidup bermewah-mewah."
+   },
+   {
+    "k": "56:47",
+    "field": "terjemahan",
+    "before": "…i tanah dan tulang-belulang,⟦⟧apakah kami benar-benar akan…",
+    "after": "…i tanah dan tulang-belulang,⟦ ⟧apakah kami benar-benar akan…"
+   },
+   {
+    "k": "58:3",
+    "field": "terjemahan",
+    "before": "…g telah mereka ucapkan wajib⟦⟧memerdekakan seorang budak s…",
+    "after": "…g telah mereka ucapkan wajib⟦ ⟧memerdekakan seorang budak s…"
+   },
+   {
+    "k": "70:18",
+    "field": "catatan 723",
+    "before": "…dnya adalah orang-orang yang⟦⟧menyimpan hartanya, tidak ma…",
+    "after": "…dnya adalah orang-orang yang⟦ ⟧menyimpan hartanya, tidak ma…"
+   },
+   {
+    "k": "70:37",
+    "field": "catatan 725",
+    "before": "…nurut sebagian mufasir, pada⟦⟧suatu hari orang-orang musyr…",
+    "after": "…nurut sebagian mufasir, pada⟦ ⟧suatu hari orang-orang musyr…"
+   },
+   {
+    "k": "86:11",
+    "field": "catatan 753",
+    "before": "… kembali ke bumi, dan begitu⟦⟧seterusnya.",
+    "after": "… kembali ke bumi, dan begitu⟦ ⟧seterusnya."
+   }
+  ],
+  "latin": [
+   {
+    "k": "2:19",
+    "before": "Au kaṣayyibim minas-samā'i fīhi ẓulumātuw wa ra‘duw wa barq(un), yaj‘alūna aṣābi‘ahum fī āżānihim minaṣ-ṣawā‘iqi ḥażaral-maut(i), wallāhu muḥīṭum bil- kāfirīn(a).",
+    "after": "Au kaṣayyibim minas-samā'i fīhi ẓulumātuw wa ra‘duw wa barq(un), yaj‘alūna aṣābi‘ahum fī āżānihim minaṣ-ṣawā‘iqi ḥażaral-maut(i), wallāhu muḥīṭum bil-kāfirīn(a)."
+   },
+   {
+    "k": "2:25",
+    "before": "Wa basysyiril-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti anna lahum jannātin tajrī min taḥtihal- anhār(u), kullamā ruziqū minhā min ṡamaratir rizqā(n), qālū hāżal-lażī ruziqnā min qablu wa utū bihī mutasyābihā(n), wa lahum fīhā azwājum muṭahharatuw wa hum fīhā khālidūn(a).",
+    "after": "Wa basysyiril-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti anna lahum jannātin tajrī min taḥtihal-anhār(u), kullamā ruziqū minhā min ṡamaratir rizqā(n), qālū hāżal-lażī ruziqnā min qablu wa utū bihī mutasyābihā(n), wa lahum fīhā azwājum muṭahharatuw wa hum fīhā khālidūn(a)."
+   },
+   {
+    "k": "2:26",
+    "before": "Innallāha lā yastaḥyī ay yaḍriba maṡalam mā ba‘ūḍatan famā fauqahā, fa'ammal- lażīna āmanū faya‘lamūna annahul-ḥaqqu mir rabbihim, wa ammal-lażīna kafarū fayaqūlūna māżā arādallāhu bihāżā maṡalā(n), yuḍillu bihī kaṡīraw wa yahdī bihī kaṡīrā(n), wa mā yuḍillu bihī illal-fāsiqīn(a).",
+    "after": "Innallāha lā yastaḥyī ay yaḍriba maṡalam mā ba‘ūḍatan famā fauqahā, fa'ammal-lażīna āmanū faya‘lamūna annahul-ḥaqqu mir rabbihim, wa ammal-lażīna kafarū fayaqūlūna māżā arādallāhu bihāżā maṡalā(n), yuḍillu bihī kaṡīraw wa yahdī bihī kaṡīrā(n), wa mā yuḍillu bihī illal-fāsiqīn(a)."
+   },
+   {
+    "k": "2:37",
+    "before": "Fatalaqqā ādamu mir rabbihī kalimātin fatāba ‘alaih(i), innahū huwat-tawwābur- raḥīm(u).",
+    "after": "Fatalaqqā ādamu mir rabbihī kalimātin fatāba ‘alaih(i), innahū huwat-tawwābur-raḥīm(u)."
+   },
+   {
+    "k": "2:58",
+    "before": "Wa iż qulnadkhulū hāżihil-qaryata fakulū minhā ḥaiṡu syi'tum ragadaw wadkhulul- bāba sujjadaw wa qūlū ḥiṭṭatun nagfir lakum khaṭāyākum, wa sanazīdul-muḥsinīn(a).",
+    "after": "Wa iż qulnadkhulū hāżihil-qaryata fakulū minhā ḥaiṡu syi'tum ragadaw wadkhulul-bāba sujjadaw wa qūlū ḥiṭṭatun nagfir lakum khaṭāyākum, wa sanazīdul-muḥsinīn(a)."
+   },
+   {
+    "k": "2:61",
+    "before": "Wa iż qultum yā mūsā lan naṣbira ‘alā ṭa‘āmiw wāḥidin fad‘u lanā rabbaka yukhrij lanā mimmā tumbitul-arḍu mim baqlihā wa qiṡṡā'ihā wa fūmihā wa ‘adasihā wa baṣalihā, qāla atastabdilūnal-lażī huwa adnā bil-lażī huwa khair(un), ihbiṭū miṣran fa inna lakum mā sa'altum, wa ḍuribat ‘alaihimuż-żillatu wal-maskanatu wa bā'ū bigaḍabim minallāh(i), żālika bi'annahum kānū yakfurūna bi'āyātillāhi wa yaqtulūnan- nabiyyīna bi gairil-ḥaqq(i), żālika bimā ‘aṣaw wa kānū ya‘tadūn(a).",
+    "after": "Wa iż qultum yā mūsā lan naṣbira ‘alā ṭa‘āmiw wāḥidin fad‘u lanā rabbaka yukhrij lanā mimmā tumbitul-arḍu mim baqlihā wa qiṡṡā'ihā wa fūmihā wa ‘adasihā wa baṣalihā, qāla atastabdilūnal-lażī huwa adnā bil-lażī huwa khair(un), ihbiṭū miṣran fa inna lakum mā sa'altum, wa ḍuribat ‘alaihimuż-żillatu wal-maskanatu wa bā'ū bigaḍabim minallāh(i), żālika bi'annahum kānū yakfurūna bi'āyātillāhi wa yaqtulūnan-nabiyyīna bi gairil-ḥaqq(i), żālika bimā ‘aṣaw wa kānū ya‘tadūn(a)."
+   },
+   {
+    "k": "2:62",
+    "before": "Innal-lażīna āmanū wal-lażīna hādū wan-naṣārā waṣ-ṣābi'īna man āmana billāhi wal- yaumil-ākhiri wa ‘amila ṣāliḥan fa lahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a).",
+    "after": "Innal-lażīna āmanū wal-lażīna hādū wan-naṣārā waṣ-ṣābi'īna man āmana billāhi wal-yaumil-ākhiri wa ‘amila ṣāliḥan fa lahum ajruhum ‘inda rabbihim, wa lā khaufun ‘alaihim wa lā hum yaḥzanūn(a)."
+   },
+   {
+    "k": "4:59",
+    "before": "Yā ayyuhal-lażīna āmanū aṭī‘ullāha wa aṭī‘ur-rasūla wa ulil-amri minkum, fa in tanāza‘tum fī syai'in fa rudd­hu ilallāhi war-rasūli in kuntum tu'minūna billāhi wal-yaumil-ākhir(i), żālika khairuw wa aḥsanu ta'wīlā(n).",
+    "after": "Yā ayyuhal-lażīna āmanū aṭī‘ullāha wa aṭī‘ur-rasūla wa ulil-amri minkum, fa in tanāza‘tum fī syai'in fa ruddhu ilallāhi war-rasūli in kuntum tu'minūna billāhi wal-yaumil-ākhir(i), żālika khairuw wa aḥsanu ta'wīlā(n)."
+   },
+   {
+    "k": "5:2",
+    "before": "Yā ayyuhal-lażīna āmanū lā tuḥillū sya‘ā'irallāhi wa lasy-syahral-ḥarāma wa lal-hadya wa lal-qalā'ida wa lā āmmīnal-baital-ḥarāma yabtagūna faḍlam mir rabbihim wa riḍwānā(n), wa iżā ḥalaltum faṣṭādū, wa lā yajrimannakum syana'ānu qaumin an ṣaddūkum ‘anil- asjidil-ḥarāmi an ta‘tadū, wa ta‘āwanū ‘alal-birri wat-taqwā, wa lā ta‘āwanū ‘alal-iṡmi wal-‘udwān(i), wattaqullāh(a), innallāha syadīdul-‘iqāb(i).",
+    "after": "Yā ayyuhal-lażīna āmanū lā tuḥillū sya‘ā'irallāhi wa lasy-syahral-ḥarāma wa lal-hadya wa lal-qalā'ida wa lā āmmīnal-baital-ḥarāma yabtagūna faḍlam mir rabbihim wa riḍwānā(n), wa iżā ḥalaltum faṣṭādū, wa lā yajrimannakum syana'ānu qaumin an ṣaddūkum ‘anil-asjidil-ḥarāmi an ta‘tadū, wa ta‘āwanū ‘alal-birri wat-taqwā, wa lā ta‘āwanū ‘alal-iṡmi wal-‘udwān(i), wattaqullāh(a), innallāha syadīdul-‘iqāb(i)."
+   },
+   {
+    "k": "5:41",
+    "before": "Yā ayyuhar-rasūlu lā yaḥzunkal-lażīna yusāri‘ūna fil-kufri minal-lażīna qālū āmannā bi'afwāhihim wa lam tu'min qulūbuhum - wa minal-lażīna hādū - sammā‘ūna lil-każibi sammā‘ūna liqaumin ākharīna lam ya'tūk(a), yuḥarrifūnal-kalima mim ba‘di mawāḍi‘ih(ī), yaqūlūna in ūtītum hāżā fa khuż­hu wa illam tu'tauhu faḥżarū, wa may yuridillāhu fitnatahū falan tamlika lahū minallāhi syai'ā(n), ulā'ikal-lażīna lam yuridillāhu ay yuṭahhira qulūbahum, lahum fid-dun-yā khizyuw wa lahum fil-ākhirati ‘ażābun ‘aẓīm(un).",
+    "after": "Yā ayyuhar-rasūlu lā yaḥzunkal-lażīna yusāri‘ūna fil-kufri minal-lażīna qālū āmannā bi'afwāhihim wa lam tu'min qulūbuhum - wa minal-lażīna hādū - sammā‘ūna lil-każibi sammā‘ūna liqaumin ākharīna lam ya'tūk(a), yuḥarrifūnal-kalima mim ba‘di mawāḍi‘ih(ī), yaqūlūna in ūtītum hāżā fa khużhu wa illam tu'tauhu faḥżarū, wa may yuridillāhu fitnatahū falan tamlika lahū minallāhi syai'ā(n), ulā'ikal-lażīna lam yuridillāhu ay yuṭahhira qulūbahum, lahum fid-dun-yā khizyuw wa lahum fil-ākhirati ‘ażābun ‘aẓīm(un)."
+   },
+   {
+    "k": "5:101",
+    "before": "Yā ayyuhal-lażīna āmanū lā tas'alū ‘an asy-yā'a in tubda lakum tasu'kum, wa in tas'alū ‘anhā ḥīna yunazzalul-qur'ānu tubda lakum, afallāhu ‘anhā, wallāhu gafūrun ḥalīm(un).",
+    "after": "Yā ayyuhal-lażīna āmanū lā tas'alū ‘an asy-yā'a in tubda lakum tasu'kum, wa in tas'alū ‘anhā ḥīna yunazzalul-qur'ānu tubda lakum, ‘afallāhu ‘anhā, wallāhu gafūrun ḥalīm(un)."
+   },
+   {
+    "k": "6:63",
+    "before": "Qul may yunajjīkum min ẓulumātil-barri wal-baḥri tad‘ūnahū taḍarru‘aw wa khufyah(tan), la'in anjānā min hāżihī lanakūnanna minasy- syākirīn(a).",
+    "after": "Qul may yunajjīkum min ẓulumātil-barri wal-baḥri tad‘ūnahū taḍarru‘aw wa khufyah(tan), la'in anjānā min hāżihī lanakūnanna minasy-syākirīn(a)."
+   },
+   {
+    "k": "6:125",
+    "before": "Fa may yuridillāhu ay yahdiyahū yasyraḥ ṣadrahū lil-islām(i), wa may yurid ay yuḍillahū yaj‘al ṣadrahū ḍayyiqan ḥarajan ka'annamā yaṣṣa‘‘adu fis-samā'(i), każālika yaj‘alullāhur-rijsa ‘alal-lażīna lā yu'minūn(a).",
+    "after": "Fa may yuridillāhu ay yahdiyahū yasyraḥ ṣadrahū lil-islām(i), wa may yurid ay yuḍillahū yaj‘al ṣadrahū ḍayyiqan ḥarajan ka'annamā yaṣṣa‘adu fis-samā'(i), każālika yaj‘alullāhur-rijsa ‘alal-lażīna lā yu'minūn(a)."
+   },
+   {
+    "k": "9:69",
+    "before": "Kal-lażīna min qablikum kānū asyadda minkum quwwataw wa akṡara amwālaw wa aulādā(n), fastamta‘ū bikhalāqihim fastamta‘tum bikhalāqikum kamastamta‘al-lażīna min qablikum bikhalāqihim wa khuḍtum kal-lażī khāḍū, ulā'ika ḥabiṭat amāluhum fid-dun-yā wal-ākhirah(ti), wa ulā'ika humul-khāsirūn(a).",
+    "after": "Kal-lażīna min qablikum kānū asyadda minkum quwwataw wa akṡara amwālaw wa aulādā(n), fastamta‘ū bikhalāqihim fastamta‘tum bikhalāqikum kamastamta‘al-lażīna min qablikum bikhalāqihim wa khuḍtum kal-lażī khāḍū, ulā'ika ḥabiṭat a‘māluhum fid-dun-yā wal-ākhirah(ti), wa ulā'ika humul-khāsirūn(a)."
+   },
+   {
+    "k": "10:3",
+    "before": "Inna rabbakumullāhul -lażī khalaqas-samāwāti wal-arḍa fī sittati ayyāmin ṡummastawā ‘alal-‘arsyi yudabbirul-amr(a), mā min syafī‘in illā mim ba‘di iżnih(ī), żālikumullāhu rabbukum fa‘budūh(u), afalā tażakkarūn(a).",
+    "after": "Inna rabbakumullāhul-lażī khalaqas-samāwāti wal-arḍa fī sittati ayyāmin ṡummastawā ‘alal-‘arsyi yudabbirul-amr(a), mā min syafī‘in illā mim ba‘di iżnih(ī), żālikumullāhu rabbukum fa‘budūh(u), afalā tażakkarūn(a)."
+   },
+   {
+    "k": "11:107",
+    "before": "Khālidīna fīhā mā dāmatis-samāwātu wal-arḍu illā mā syā'a rabbuk(a), inna rabbaka fa‘‘ālul limā yurīd(u).",
+    "after": "Khālidīna fīhā mā dāmatis-samāwātu wal-arḍu illā mā syā'a rabbuk(a), inna rabbaka fa‘ālul limā yurīd(u)."
+   },
+   {
+    "k": "13:12",
+    "before": "Huwal-lażī yurīkumul -barqa khaufaw wa ṭama‘aw wa yunsyi'us -saḥābaṡ-ṡiqāl(a).",
+    "after": "Huwal-lażī yurīkumul-barqa khaufaw wa ṭama‘aw wa yunsyi'us-saḥābaṡ-ṡiqāl(a)."
+   },
+   {
+    "k": "20:5",
+    "before": "Ar- raḥmānu ‘alal-‘arsyistawā.",
+    "after": "Ar-raḥmānu ‘alal-‘arsyistawā."
+   },
+   {
+    "k": "23:3",
+    "before": "Wal-lażīna hum anil-lagwi muriḍūn(a).",
+    "after": "Wal-lażīna hum ‘anil-lagwi mu‘riḍūn(a)."
+   },
+   {
+    "k": "30:56",
+    "before": "Wa qālal-lażīna ūtul-‘ilma wal-īmāna laqad labiṡtum fī kitābillāhi ilā yaumil-ba‘ṡ(i), fa hāżā yaumul-baṡi wa lākinnakum kuntum lā ta‘lamūn(a).",
+    "after": "Wa qālal-lażīna ūtul-‘ilma wal-īmāna laqad labiṡtum fī kitābillāhi ilā yaumil-ba‘ṡ(i), fa hāżā yaumul-ba‘ṡi wa lākinnakum kuntum lā ta‘lamūn(a)."
+   },
+   {
+    "k": "31:18",
+    "before": "Wa lā tuṣa‘‘ir khaddaka lin-nāsi wa lā tamsyi fil-arḍi maraḥā(n), innallāha lā yuḥibbu kulla mukhtālin fakhūr(in).",
+    "after": "Wa lā tuṣa‘ir khaddaka lin-nāsi wa lā tamsyi fil-arḍi maraḥā(n), innallāha lā yuḥibbu kulla mukhtālin fakhūr(in)."
+   },
+   {
+    "k": "44:47",
+    "before": "Khużūhu fa‘tilūhu ilā sawā'il-jaḥīm(i).",
+    "after": "Khużūhu fa‘tilūhu ilā sawā'il-jaḥīm(i)."
+   },
+   {
+    "k": "45:21",
+    "before": "Am ḥasibal-lażīnajtaraḥus -sayyi'āti an naj‘alahum kal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti sawā'am maḥyāhum wa mamātuhum, sā'a mā yaḥkumūn(a).",
+    "after": "Am ḥasibal-lażīnajtaraḥus-sayyi'āti an naj‘alahum kal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti sawā'am maḥyāhum wa mamātuhum, sā'a mā yaḥkumūn(a)."
+   },
+   {
+    "k": "52:13",
+    "before": "Yauma yuda‘‘ūna ilā nāri jahannama da‘‘ā(n).",
+    "after": "Yauma yuda‘ūna ilā nāri jahannama da‘ā(n)."
+   },
+   {
+    "k": "81:12",
+    "before": "Wa iżal-jaḥīmu su‘‘irat.",
+    "after": "Wa iżal-jaḥīmu su‘irat."
+   },
+   {
+    "k": "85:16",
+    "before": "Fa‘‘ālul limā yurīd(u).",
+    "after": "Fa‘ālul limā yurīd(u)."
+   },
+   {
+    "k": "89:15",
+    "before": "Fa ammal-insānu iżā mabtalāhu rabbuhū fa akramahū wa na‘‘amah(ū), fa yaqūlu rabbī akraman(i).",
+    "after": "Fa ammal-insānu iżā mabtalāhu rabbuhū fa akramahū wa na‘amah(ū), fa yaqūlu rabbī akraman(i)."
+   },
+   {
+    "k": "107:2",
+    "before": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+    "after": "Fa żālikal-lażī yadu‘ul-yatīm(a)."
+   }
+  ],
+  "review": [
+   {
+    "ayat": "3:13",
+    "catatan": "Kurung tutup untuk “(dalam pertempuran” tidak ada di semua sumber digital (situs resmi, equran.id, api.myquran.com, quran.nu.or.id). Kemungkinan tertelan penanda catatan kaki 86, seperti kasus QS 51:37, tetapi tanpa pembanding teks dibiarkan apa adanya."
+   },
+   {
+    "ayat": "22:27",
+    "catatan": "Kurung tutup untuk “(Wahai Ibrahim,” tidak ada di semua sumber digital (situs resmi, equran.id, api.myquran.com, quran.nu.or.id). Posisi kurung tidak bisa dipastikan tanpa edisi cetak, jadi teks dibiarkan apa adanya."
+   }
+  ],
+  "unrecorded": []
+ }
+}
